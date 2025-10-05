@@ -9,6 +9,7 @@
           fastfetch
         end
         ''; 
+    plugins = [ pkgs.fishPlugins.done ];
     shellAliases = { 
       ls = "eza -al --color=always --group-directories-first --icons";
       la = "eza -a --color=always --group-directories-first --icons";
@@ -19,7 +20,18 @@
       untar = "tar -txvf";
       wget = "wget -c";
       psmem ="'ps auxf | sort -nr -k 4'";
-
+      psmem10 = "'ps auxf | sort -nr -k 4 | head -10'";
+      .. = "cd ..";
+      ... = "cd "../..";
+      .... = "cd ../../..";
+      ..... = "cd ../../../..";
+      ...... = "cd ../../../../..";
+      dir =  "dir --color=auto";
+      vdir = "vdir --color=auto";
+      grep = "grep --color=auto";
+      fgrep = "fgrep --color=auto";
+      egrep = "egrep --color=auto";
+      hw = "hwinfo --short";  
      };  
    };
 }
