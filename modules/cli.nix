@@ -97,7 +97,6 @@
     bc
     jq
     hwinfo
-    ps
   ];
 
   documentation.dev.enable = true;
