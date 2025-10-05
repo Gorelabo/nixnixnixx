@@ -12,7 +12,6 @@
     plugins = [
       {
         name = "nix-fish-done";
-        src = "pkgs.fishPlugins.nix-fish-done.src";
       }
     ];
     shellAliases = { 
