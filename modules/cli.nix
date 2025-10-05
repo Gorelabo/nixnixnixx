@@ -97,6 +97,7 @@
     bc
     jq
     hwinfo
+    fcitx
   ];
 
   documentation.dev.enable = true;

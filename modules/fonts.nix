@@ -26,6 +26,19 @@
       symbola
       terminus_font
       victor-mono
+      carlito
+      ipafont
+      kochi-substitute
+      source-code-pro
+      ttf_bitstream_vera
     ];
+
+   fontconfig = {
+     ultimate.enable = true;
+   };
+
+   i18.inputMethod.enabled = fcitx;
+   i18.inputMethod.fcitx.engines = with pkgs.fcitx-engines; [ mozc ];  
+
   };
 }
