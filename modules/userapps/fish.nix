@@ -3,8 +3,10 @@
 {
   programs.fish = {
     enable = true;
-      interactiveShellInit = ''
+      shellInit = ''
         set -U __done_min_cmd_duration 30000
+      '';
+      interactiveShellInit = ''
         starship init fish | source
           function fish_greeting
             fastfetch
