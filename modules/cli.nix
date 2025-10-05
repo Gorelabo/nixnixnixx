@@ -1,0 +1,104 @@
+{ pkgs, config, ... }:
+
+{
+
+
+  environment.systemPackages = with pkgs; [
+    grim
+    ncdu
+    curl
+    wget
+    btrfs-progs
+    btop
+    cmatrix
+    dua
+    lm_sensors
+    duf
+    cmake
+    cpufrequtils
+    gcc
+    git
+    cava
+    dysk
+    cargo
+    fastfetch
+    clang
+    cava
+    cargo
+    cliphist
+    dysk
+    eog
+    eza
+    findutils
+    figlet
+    ffmpeg
+    fd
+    feh
+    file-roller
+    glib
+    gsettings-qt
+    gnumake
+    grimblast
+    inxi
+    killall
+    kdePackages.qt6ct
+    kdePackages.qtwayland
+    kdePackages.qtstyleplugin-kvantum
+    lazydocker
+    libappindicator
+    libnotify
+    #libsForQT5.qtstyleplugin-kvantum
+    #libsForQT5.qt5ct
+    #nvtopPacakges.full
+    openssl
+    pciutils
+    networkmanagerapplet
+    pamixer
+    pavucontrol
+    playerctl
+    kdePackages.polkit-kde-agent-1
+    unzip
+    rofi
+    slurp
+    swappy
+    swaynotificationcenter
+    swww
+    unzip
+    wallust
+    wdisplays
+    wl-clipboard
+    wlr-randr
+    wlogout
+    wget
+    xarchiver
+    yad
+    yazi
+    yt-dlp
+    caligula
+    atop
+    gdu
+    glances
+    gping
+    htop
+    hyfetch
+    ipfetch
+    lsd
+    pfetch
+    ripgrep
+    socat
+    ugrep
+    unrar
+    cpufetch
+    cpuid
+    cpu-x
+    smartmontools
+    man-pages
+    man-pages-posix
+    bc
+    jq
+  ];
+
+  documentation.dev.enable = true;
+}   
+
+
