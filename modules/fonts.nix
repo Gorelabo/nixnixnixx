@@ -38,7 +38,7 @@
 
    i18.inputMethod = {
      enabled = "fcitx5";
-    fcitx5.addons = with pkgs.fcitx-engines; [
+    fcitx5.addons = with pkgs.fcitx-addons; [
       mozc
     ];
   };
