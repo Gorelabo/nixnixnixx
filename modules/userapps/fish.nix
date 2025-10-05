@@ -21,11 +21,11 @@
       wget = "wget -c";
       psmem ="'ps auxf | sort -nr -k 4'";
       psmem10 = "'ps auxf | sort -nr -k 4 | head -10'";
-      .. = "cd ..";
-      ... = "cd "../..";
-      .... = "cd ../../..";
-      ..... = "cd ../../../..";
-      ...... = "cd ../../../../..";
+     '..' = "cd ..";
+      '...' = "cd "../..";
+      '...'. = "cd ../../..";
+      '.....' = "cd ../../../..";
+      '......' = "cd ../../../../..";
       dir =  "dir --color=auto";
       vdir = "vdir --color=auto";
       grep = "grep --color=auto";
