@@ -13,7 +13,7 @@
     plugins = [
       {
         name = "done";
-        src = pkgs.fishPlugins.done.src;;
+        src = pkgs.fishPlugins.done.src;
       }
     ]; 
     shellAliases = { 
