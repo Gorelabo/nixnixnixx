@@ -53,6 +53,9 @@
   services.displayManager.gdm.enable = true;
   services.desktopManager.gnome.enable = true;
 
+  #Enable flatpak
+  services.flatpak.enable = true;
+
   # Configure keymap in X11
   services.xserver.xkb = {
     layout = "us";
