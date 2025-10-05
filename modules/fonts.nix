@@ -38,7 +38,7 @@
    i18n.inputMethod = {
     type = "fcitx5";
     fcitx5.addons = with pkgs; [
-      mozc
+      fcitx5-mozc
     ];
   };
      
