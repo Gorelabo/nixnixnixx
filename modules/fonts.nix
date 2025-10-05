@@ -32,13 +32,17 @@
       source-code-pro
       ttf_bitstream_vera
     ];
+  };
 
    fontconfig = {
      ultimate.enable = true;
    };
 
-   i18.inputMethod.enabled = "fcitx";
-   i18.inputMethod.fcitx.engines = with pkgs.fcitx-engines; [ mozc ];  
-
+   i18.inputMethod = {
+     enabled = "fcitx5";
+    fcitx5.addons = with pkgs.fcitx-engines; [
+      mozc
+    ];
   };
+     
 }
