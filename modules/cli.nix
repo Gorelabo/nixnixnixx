@@ -98,6 +98,7 @@
     jq
     hwinfo
     fcitx5
+    neofetch
   ];
 
   documentation.dev.enable = true;
