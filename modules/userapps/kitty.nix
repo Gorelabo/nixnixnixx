@@ -14,7 +14,7 @@
       linux_display_server = "auto";
        wheel_scroll_min_lines = "1";
       window_padding_width = "4";
-      cursor_trail = true;
+      cursor_trail = "1";
       selection_foreground = "none";
       selection_background = "none";
     };
