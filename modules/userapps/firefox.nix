@@ -12,8 +12,8 @@
         Fingerprinting = true;
     };
     DisableFirefoxAccounts = false;
-    DisplayBookmarksTool = newtab;
-    DisplayMenuBar = default-off;
+    DisplayBookmarksTool = "newtab";
+    DisplayMenuBar = "default-off";
     SearchBar = "unified";
     };
     profiles = {
