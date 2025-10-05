@@ -33,7 +33,6 @@
     discord
     spotify
     mudlet
-    kitty
     starship
   ];  
 
