@@ -5,12 +5,13 @@
   imports = [ 
   (import ./gaming.nix {inherit pkgs;})
   (import ./fish.nix {inherit config pkgs;})
+  (import ./firefox.nix {inherit config pkgs;})
   ];
 
   #nixpkages.config.allowUnfree = true;
   
-  programs.firefox = {
-    enable = true;
+#  programs.firefox = {
+#    enable = true;
 #    ExtentionSettings = {
 #      #uBlock
 #      "uBlock0@raymondhill.net" = {
@@ -23,7 +24,7 @@
 #        installation_mode = "force_installed";
 #      };
 #    };  
-  };
+#  };
    
 #   programs.waybar.enable = true;
 #   xdg.configFile."waybar/config.jsonc".source = /.config/waybar/config;
