@@ -9,7 +9,12 @@
           fastfetch
         end
         ''; 
-    plugins = [ pkgs.fishPlugins.done ];
+    plugins = [
+      {
+        name = "nix-fish-done";
+        src = "pkgs.fishPlugins.nix-fish-done.src";
+      }
+    ];
     shellAliases = { 
       ls = "eza -al --color=always --group-directories-first --icons";
       la = "eza -a --color=always --group-directories-first --icons";
