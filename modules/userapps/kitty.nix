@@ -4,7 +4,7 @@
    #kitty configuration, should replace dotfile
   programs.kitty = {
     enable = true;
-    themeFiles = "AtelierSulphurpool";
+    themeFile = "AtelierSulphurpool";
     settings = {
       dynamic_background_opacity = true;
       enable_audio_bell = false;
