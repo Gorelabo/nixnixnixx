@@ -10,12 +10,6 @@
         end
         set -U __done_min_cmd_duration 30000
       ''; 
-    plugins = [
-      {
-        name = "done";
-        src = pkgs.fishPlugins.done.src;
-      }
-    ];
     shellAliases = { 
       ls = "eza -al --color=always --group-directories-first --icons";
       la = "eza -a --color=always --group-directories-first --icons";
