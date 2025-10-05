@@ -6,7 +6,7 @@
   (import ./gaming.nix {inherit pkgs;})
   (import ./fish.nix {inherit config pkgs;})
   (import ./kitty.nix {inherit config pkgs;})
-  (import ./firefox.nix {inherit config;})
+  (import ./firefox.nix {inherit config pkgs;})
   ];
 
   #nixpkages.config.allowUnfree = true;
