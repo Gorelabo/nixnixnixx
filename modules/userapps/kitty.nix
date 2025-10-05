@@ -4,7 +4,7 @@
    #kitty configuration, should replace dotfile
   programs.kitty = {
     enable = true;
-    themeFile = "atelier-cave-dark";
+    themeFile = "atelier-sulphurpool-dark";
     settings = {
       dynamic_background_opacity = true;
       enable_audio_bell = false;
@@ -18,6 +18,9 @@
       cursor_trail = "1";
       selection_foreground = "none";
       selection_background = "none";
+      foreground = "#dddddd";
+      background = "#000000";
+      cursor = "#dddddd";
     };
     
     font = {
