@@ -36,7 +36,7 @@
 
    fonts.fontconfig.ultimate.enable = true;
 
-   i18.inputMethod = {
+   i18n.inputMethod = {
      enabled = "fcitx5";
     fcitx5.addons = with pkgs; [
       mozc
