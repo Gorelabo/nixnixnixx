@@ -11,7 +11,9 @@
           "browser.startup.homepage" = "about:blank";
          };
       };
+    };
   };
+
 }
        
 
