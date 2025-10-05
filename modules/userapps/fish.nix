@@ -13,7 +13,7 @@
         function __done_notify
           set -l duration $argv[1]
           set -l title "$duration"
-          command -sq notify-send; and notify-send "Command Done" "$title"
+          command -sq notify-send; and notify-send "Command Done" "$duration"
         end
         ''; 
     plugins = [
