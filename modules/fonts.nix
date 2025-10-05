@@ -34,7 +34,6 @@
     ];
   };
 
-   fonts.fontconfig.ultimate.enable = true;
 
    i18n.inputMethod = {
      enabled = "fcitx5";
