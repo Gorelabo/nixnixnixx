@@ -41,8 +41,14 @@
         };
       };
     };
+    
+   
+    Preferences = {
+      browser.contentblocking.catagory = "standard";
+      broswer.search.region = "US";
+    };
+         
   };
-
 }
        
 
