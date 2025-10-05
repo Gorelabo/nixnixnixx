@@ -8,6 +8,7 @@
         function fish_greeting
           fastfetch
         end
+        set -U __done_min_cmd_duration 30000
       ''; 
     plugins = [
       {
