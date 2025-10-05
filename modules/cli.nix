@@ -96,6 +96,7 @@
     man-pages-posix
     bc
     jq
+    hwinfo
   ];
 
   documentation.dev.enable = true;
