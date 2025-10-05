@@ -10,7 +10,7 @@
         end
         ''; 
     plugins = with pkgs.fishPlugins; [
-      done-fish.src
+      fishPlugins.done
     ];
     shellAliases = { 
       ls = "eza -al --color=always --group-directories-first --icons";
