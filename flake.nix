@@ -20,6 +20,7 @@
         ./modules/portals.nix
         ./modules/amd.nix
         ./modules/fonts.nix
+        ./modules/userapps/firefox.nix
 #        ./modules/theme.nix
         #Enabling home-manager and basic configuration
          home-manager.nixosModules.home-manager 
