@@ -34,6 +34,7 @@
     spotify
     mudlet
     starship
+    flatpak
   ];  
 
 }
