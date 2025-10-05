@@ -9,8 +9,11 @@
           fastfetch
         end
         ''; 
-    plugins = with pkgs.fishPlugins; [
-      fishPlugins.done
+    plugins = [
+      {
+        name = "done";
+        src = pkgs.fishPlugins.done.src;
+      }
     ];
     shellAliases = { 
       ls = "eza -al --color=always --group-directories-first --icons";
