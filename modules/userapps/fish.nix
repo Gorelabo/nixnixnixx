@@ -4,16 +4,9 @@
   programs.fish = {
     enable = true;
       interactiveShellInit = ''
-        set -g __done_min_comand duration 3000
         starship init fish | source
         function fish_greeting
           fastfetch
-        end
-        functions -e __done_notify
-        function __done_notify
-          set -l duration $argv[1]
-          set -l title "$duration"
-          command -sq notify-send; and notify-send "Command Done" "$duration"
         end
         ''; 
     plugins = [
