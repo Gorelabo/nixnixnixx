@@ -18,6 +18,8 @@
       tarnow = "tar -acf";
       untar = "tar -txvf";
       wget = "wget -c";
+      psmem ="'ps auxf | sort -nr -k 4'";
+
      };  
    };
 }
