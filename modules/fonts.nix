@@ -37,7 +37,7 @@
      ultimate.enable = true;
    };
 
-   i18.inputMethod.enabled = fcitx;
+   i18.inputMethod.enabled = "fcitx";
    i18.inputMethod.fcitx.engines = with pkgs.fcitx-engines; [ mozc ];  
 
   };
