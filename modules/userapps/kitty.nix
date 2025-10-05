@@ -8,7 +8,7 @@
     enable_audio_bell = false;
     confirm_os_window_close = 0;
     #background_opacity = "0.9";
-    dynamic_background_opacity = "1";
+    #dynamic_background_opacity = "1";
     scrollback_lines = 2000;
     linux_display_server = "auto";
     wheel_scroll_min_lines = "1";
