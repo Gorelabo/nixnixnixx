@@ -9,7 +9,7 @@
           fastfetch
         end
         functions."done_notify" = ''
-          function done_notify -- on-event fish_postexec
+          function done_notify --on-event fish_postexec
             if test $CMD_DURATION -ge 1000
              set -l seconds (math $CMD_DURATION / 1000)
              set -l minutes (math -s0 "$seconds  / 60")
@@ -20,7 +20,7 @@
                echo "$seconds"s"
              end
           end
-         end 
+        end 
         ''; 
     plugins = [
       {
