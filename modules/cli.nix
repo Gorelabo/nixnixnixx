@@ -21,7 +21,6 @@
     cava
     dysk
     cargo
-    fastfetch
     clang
     cava
     cargo
