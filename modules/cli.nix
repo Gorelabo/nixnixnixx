@@ -98,6 +98,7 @@
     hwinfo
     fcitx5
     neofetch
+    btrfs-assistant #not CLI, but important utility
   ];
 
   documentation.dev.enable = true;
