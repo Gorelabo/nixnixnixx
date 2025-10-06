@@ -7,6 +7,7 @@
   (import ./fish.nix {inherit config pkgs;})
   (import ./kitty.nix {inherit config pkgs;})
   (import ./firefox.nix {inherit config pkgs;})
+  (import ./fastfetch.nix {inherit config pkgs;})
   ];
 
   #nixpkages.config.allowUnfree = true;
