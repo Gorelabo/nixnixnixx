@@ -48,7 +48,7 @@
          #Date
          {
            monitor = "";
-           text = text = "cmd[update:1000] echo '$(date +'%M')'";
+           text = "cmd[update:1000] echo '$(date +'%M')'";
            font_size  = 20;
            text_align = "left";
            font_family = "JetBrainsMono Nerd Font";
@@ -59,7 +59,7 @@
          #User
          {
            monitor = "";
-           text = $USER;
+           text = "$USER";
            color = "rgba(205,  214, 224, 0.80)";
            outline_thickness = 0;
            dots_size = "0.2";
