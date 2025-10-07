@@ -1,0 +1,43 @@
+{ pkgs, config, ... }:
+
+{
+
+  programs.hyprlock = {
+    enable = true;
+    settings = {
+      general = {
+        grace = 1;
+        fractional_scaling = 2;
+         immediate_render = true;
+     }
+
+     background {
+       monitor =
+       path = "~/.config/hypr/wallpaper_effects/.wallpaper_current";  
+       blur_size = 3;
+       blur_passes = 2;
+       contrast = "1.3000";
+       brightness = "0.8000";
+       vibrancy = "0.2100";
+       vibrancy_darkness = "0.0";
+     }
+     
+     #Greetings
+     label {
+       monitor = 
+       text = "We are all Us";
+       color = "rgba(205, 214, 224, .74)";
+       font_size = 55;
+       font_family = "JetBrainsMono Nerd Font"; 
+       position = "165, 320";
+       halign = "left";
+       valign = "center";
+     };
+     
+     #Time
+     label {
+       monitor = 
+       text = "cmd[update:1000] echo '<span>$(date  $'%I:%M')</span'"  
+     };
+  };
+}  
