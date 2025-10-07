@@ -37,7 +37,7 @@
          #Hours/Minutes
        {
          monitor = "";
-         text = "cmd[update:1000] echo '<span>$(date  $'%I:%M')</span'";
+         text = ''cmd[update:1000] echo "<span>$(date  $'%I:%M')</span"'';
          color = "rgba(205, 214, 224,, .75)";
          font_size = 40;
          font_family = "JetBrainsMono Nerd Font";
