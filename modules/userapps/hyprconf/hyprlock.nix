@@ -23,22 +23,23 @@
        };
      
        #Greetings
-       label = {
-         monitor = "";
-         text = "We are all Us";
-         color = "rgba(205, 214, 224, .74)";
-         font_size = 55;
-         font_family = "JetBrainsMono Nerd Font"; 
-         position = "165, 320";
-         halign = "left";
-         valign = "center";
-       };
-     
-       #Time
-       label = {
-         monitor = "";
-         text = "cmd[update:1000] echo '<span>$(date  $'%I:%M')</span'";  
-       };
+       labels = [
+         {
+           monitor = "";
+           text = "We are all Us";
+           color = "rgba(205, 214, 224, .74)";
+           font_size = 55;
+           font_family = "JetBrainsMono Nerd Font"; 
+           position = "165, 320";
+           halign = "left";
+           valign = "center";
+         }
+         #Hours/Minutes
+         {
+           monitor = "";
+           text = "cmd[update:1000] echo '<span>$(date  $'%I:%M')</span'";  
+         }
+       ];
     };
   };
 }  
