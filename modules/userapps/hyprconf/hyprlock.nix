@@ -56,8 +56,71 @@
            halign = "left";
            valign = "center";
          }
-
+         #User
+         {
+           monitor = "";
+           text = $USER;
+           color = "rgba(205,  214, 224, 0.80)";
+           outline_thickness = 0;
+           dots_size = "0.2";
+           dots_spacing = "0.2";
+           dots_center = true;
+           font_size = 16;
+           font_family = "JetBrainsMono Nerd Font";
+           halign = "left";
+           valign = "center";
+         }
        ];
+          
+       #Ducks
+         image = {
+           monitor = "";
+           path = "~/.config/hypr/image.pnp";
+           border_size = 1;
+           border_color = "rgba(137, 180, 250, .75)";
+           size = 160;
+           rounding = "-1";
+           rotate = 0;
+           reload_time = "-1";
+           reload_cmd = "";
+           position = "249, 25";
+           halign = "left";
+           valign = "center";
+         };
+         #User-Box
+         shape = {
+           monitor = "";
+           size = "320, 55";
+           color = "rgba(255, 255, 255, .2)";
+           rounding = "-1";
+           border_size = 0;
+           border_color = "rgba(255, 255, 255, 1)";
+           rotate = 0;
+           xray = false;
+           position = "170, -140";
+           halign = "left";
+           valign = "center";
+         };
+         #Input Field
+         input-field = {
+           monitor = "";
+           size = "320, 55";
+           outline_thickness = 0;
+           dots_size = "0.2";
+           dots_spacing = "0.2";
+           dots_center = true;
+           outer_color = "rgba(255, 255, 255, 0)";
+           inner_color = "rgba(255, 255, 255, 0.1)";
+           font_color = "rgb(205, 214, 214)";
+           fade_on_empty = false;
+           font_family = "JetBrainsMono Nerd Font";
+           paceholder_text = "<i><span foreground='##ffffff99'>🔒 Enter Password</span></i>";
+           hide_input = false;
+           position = "170, -220";
+           halign = "left";
+           valign = "center";
+         };
+              
     };
   };
 }  
