@@ -48,7 +48,7 @@
          #Date
        {
          monitor = "";
-         text = "cmd[update:1000] echo '$(date +'%M')'";
+         text =''cmd[update:1000] echo "$(date +'%M')"'';
          font_size  = 20;
          text_align = "left";
          font_family = "JetBrainsMono Nerd Font";
