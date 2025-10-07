@@ -120,6 +120,6 @@
        halign = "left";
        valign = "center";
      };
-              
+   };           
   };
 }  
