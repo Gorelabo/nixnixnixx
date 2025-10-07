@@ -59,7 +59,7 @@
          #User
          {
            monitor = "";
-           text = "$USER";
+           text = "Gorelab";
            color = "rgba(205,  214, 224, 0.80)";
            outline_thickness = 0;
            dots_size = "0.2";
