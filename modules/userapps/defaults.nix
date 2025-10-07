@@ -37,6 +37,7 @@
     spotify
     mudlet
     starship
+    neovim
   ];  
 
 }
