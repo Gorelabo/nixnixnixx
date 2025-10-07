@@ -9,9 +9,9 @@
         grace = 1;
         fractional_scaling = 2;
          immediate_render = true;
-     }
+     };
 
-     background {
+     background = {
        monitor =
        path = "~/.config/hypr/wallpaper_effects/.wallpaper_current";  
        blur_size = 3;
@@ -20,10 +20,10 @@
        brightness = "0.8000";
        vibrancy = "0.2100";
        vibrancy_darkness = "0.0";
-     }
+     };
      
      #Greetings
-     label {
+     label = {
        monitor = 
        text = "We are all Us";
        color = "rgba(205, 214, 224, .74)";
@@ -35,7 +35,7 @@
      };
      
      #Time
-     label {
+     label = {
        monitor = 
        text = "cmd[update:1000] echo '<span>$(date  $'%I:%M')</span'"  
      };
