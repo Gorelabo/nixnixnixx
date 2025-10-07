@@ -12,7 +12,7 @@
      };
 
      background = {
-       monitor =
+       monitor = "";
        path = "~/.config/hypr/wallpaper_effects/.wallpaper_current";  
        blur_size = 3;
        blur_passes = 2;
@@ -24,7 +24,7 @@
      
      #Greetings
      label = {
-       monitor = 
+       monitor = "";
        text = "We are all Us";
        color = "rgba(205, 214, 224, .74)";
        font_size = 55;
@@ -36,7 +36,7 @@
      
      #Time
      label = {
-       monitor = 
+       monitor = "";
        text = "cmd[update:1000] echo '<span>$(date  $'%I:%M')</span'"  
      };
   };
