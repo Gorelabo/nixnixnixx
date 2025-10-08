@@ -23,7 +23,7 @@
      };
      
        #Greetings
-     labels = [
+     label = [
        {
          monitor = "";
          text = "We are all Us";
@@ -37,8 +37,8 @@
          #Hours/Minutes
        {
          monitor = "";
-         text = ''cmd[update:1000] echo "<span>$(date  $'%I:%M')</span"'';
-         color = "rgba(205, 214, 224,, .75)";
+         text = ''cmd[update:1000] echo "<span>$(date +"%I:%M")</span>"'';
+         color = "rgba(205, 214, 224, .75)";
          font_size = 40;
          font_family = "JetBrainsMono Nerd Font";
          position = "255, 240";
@@ -48,7 +48,7 @@
          #Date
        {
          monitor = "";
-         text =''cmd[update:1000] echo "$(date +'%M')"'';
+         text =''cmd[update:18000000] echo "$(date +'%A, %B %d')"'';
          font_size  = 20;
          text_align = "left";
          font_family = "JetBrainsMono Nerd Font";
@@ -67,7 +67,8 @@
          dots_center = true;
          font_size = 16;
          font_family = "JetBrainsMono Nerd Font";
-         halign = "left";
+         position = "281, -140";
+	 halign = "left";
          valign = "center";
        }
      ];
