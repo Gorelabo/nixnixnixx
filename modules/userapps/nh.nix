@@ -11,4 +11,5 @@
       dates = "weekly";
       extraArgs = "--keep 5";
     };
+  };
 }
