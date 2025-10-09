@@ -4,8 +4,8 @@
 
   programs.nh = {
     enable = true;
-    osFlake = "/etc/nixos/flake.nix";
-    homeFlake = "/etc/nixos/flake.nix";
+    osFlake = "/etc/nixos/";
+    homeFlake = "/etc/nixos/";
     clean = {
       enable = true;
       dates = "weekly";
