@@ -98,6 +98,7 @@
     hwinfo
     fcitx5
     btrfs-assistant #not CLI, but important utility
+    fzf
   ];
 
   documentation.dev.enable = true;
