@@ -36,9 +36,10 @@
    home.packages = with pkgs; [
     discord
     spotify
-    mudlet
+#    mudlet
     starship
     neovim
   ];  
-
+  
+  services.mpd-discord-rpc.enable = false;
 }
