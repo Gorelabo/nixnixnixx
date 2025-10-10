@@ -107,13 +107,6 @@
   services.lact.enable = true;
 
   programs.fish.enable = true;
-  
-  #Support for appimage handwaving
-  programs.appimage = {
-    enable = true;
-    binfmt = true;
-  };
-
   # Install firefox.
   #programs.firefox.enable = true;
 
