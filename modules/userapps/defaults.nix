@@ -41,7 +41,6 @@
     starship
     clippy
     rustc
-    vscode
   ];  
   
   services.mpd-discord-rpc.enable = false;
