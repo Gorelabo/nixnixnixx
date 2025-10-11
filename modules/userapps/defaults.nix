@@ -41,6 +41,9 @@
     starship
     clippy
     rustc
+    vscode
+    rust-analyzer
+    nixd
   ];  
   
   services.mpd-discord-rpc.enable = false;
