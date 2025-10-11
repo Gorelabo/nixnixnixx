@@ -4,7 +4,7 @@
 
   programs.neovim = {
     enable = true;
-    programs.neovim.extraPacakges = with pkgs [
+    extraPackages = with pkgs; [
       rust-analyzer
     ];
   };
