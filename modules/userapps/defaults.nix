@@ -40,6 +40,7 @@
     starship
     neovim
     clippy
+    rustc
   ];  
   
   services.mpd-discord-rpc.enable = false;
