@@ -13,8 +13,9 @@
     ];
   extraConfig = ''
     lua << EOF
-    require('lspconfig').rust_analyzer.setup{}
-    require('lspconfig').nixd.setup{}
+    local lspconfig = require("lspconfig")
+    lspconfig.rust_analyzer.setup({})
+    lspconfig.nixd.setup({})
     EOF
   '';
   };
