@@ -8,5 +8,8 @@
       rust-analyzer
       nixd
     ];
+    plugins = with pkgs; [
+      vimPlugins.nvim-lspconfig
+    ];
   };
 }
