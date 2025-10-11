@@ -39,6 +39,7 @@
 #    mudlet
     starship
     neovim
+    clippy
   ];  
   
   services.mpd-discord-rpc.enable = false;
