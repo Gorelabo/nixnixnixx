@@ -44,10 +44,6 @@
     vscode
     rust-analyzer
     nixd
-    protontricks
-    protonup-ng
-    wine
-    winetricks
   ];  
   
   services.mpd-discord-rpc.enable = false;
