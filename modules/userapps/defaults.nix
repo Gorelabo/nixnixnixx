@@ -15,22 +15,6 @@
   ];
 
   #nixpkages.config.allowUnfree = true;
-  
-#  programs.firefox = {
-#    enable = true;
-#    ExtentionSettings = {
-#      #uBlock
-#      "uBlock0@raymondhill.net" = {
-#        install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi";
-#        installation_mode = "force_installed";
-#      };
-#      #RES
-#      "jid1-xUfzOsOFlzSOXg@jetpack" = {
-#        install_url = "https://addons.mozilla.org/firefox/downloads/file/4424459/reddit_enhancement_suite-5.24.8.xpi";
-#        installation_mode = "force_installed";
-#      };
-#    };  
-#  };
    
 #   programs.waybar.enable = true;
 #   xdg.configFile."waybar/config.jsonc".source = /.config/waybar/config;
@@ -46,5 +30,4 @@
     nixd
   ];  
   
-  services.mpd-discord-rpc.enable = false;
 }
