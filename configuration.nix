@@ -91,7 +91,7 @@
   users.users.gorelab = {
     isNormalUser = true;
     description = "gorelab";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "docker" ];
     packages = with pkgs; [
     #  thunderbird
     ];

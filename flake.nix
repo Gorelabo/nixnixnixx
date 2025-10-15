@@ -21,7 +21,7 @@
         ./modules/amd.nix
         ./modules/fonts.nix
 #        ./modules/theme.nix
-        ./modules/podman.nix
+        ./modules/docker.nix
         #Enabling home-manager and basic configuration
          home-manager.nixosModules.home-manager 
          {
