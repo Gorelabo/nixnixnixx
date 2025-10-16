@@ -91,7 +91,7 @@
   users.users.gorelab = {
     isNormalUser = true;
     description = "gorelab";
-    extraGroups = [ "networkmanager" "wheel" "docker" ];
+    extraGroups = [ "networkmanager" "wheel" "docker libvirtd" ];
     packages = with pkgs; [
     #  thunderbird
     ];
@@ -105,6 +105,12 @@
    };
 
   services.lact.enable = true;
+
+  programs.virt-manager.enable = true;
+
+  virtualisation.libvirtd.enable = true;
+  
+  virtualisation.spiceUSBRedirection.enable = true;
 
   programs.fish.enable = true;
   # Install firefox.
