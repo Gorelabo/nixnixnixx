@@ -91,7 +91,7 @@
   users.users.gorelab = {
     isNormalUser = true;
     description = "gorelab";
-    extraGroups = [ "networkmanager" "wheel" "docker libvirtd" ];
+    extraGroups = [ "networkmanager" "wheel" "docker" "libvirtd" "qemu-libvirtd" ];
     packages = with pkgs; [
     #  thunderbird
     ];
