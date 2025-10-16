@@ -51,10 +51,10 @@
 
   # Enable the GNOME Desktop Environment.
   services.displayManager.gdm.enable = true;
-#  services.desktopManager.gnome.enable = true;
-  services.desktopManager.cosmic.enable = true;
+  services.desktopManager.gnome.enable = true;
+#  services.desktopManager.cosmic.enable = true;
 #trying Niri shortly
-  programs.niri.enable = true;
+#  programs.niri.enable = true;
 
   #Enable flatpak
   services.flatpak.enable = true;
@@ -91,7 +91,7 @@
   users.users.gorelab = {
     isNormalUser = true;
     description = "gorelab";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "docker" "libvirtd" "qemu-libvirtd" ];
     packages = with pkgs; [
     #  thunderbird
     ];
@@ -105,6 +105,12 @@
    };
 
   services.lact.enable = true;
+
+  programs.virt-manager.enable = true;
+
+  virtualisation.libvirtd.enable = true;
+  
+  virtualisation.spiceUSBRedirection.enable = true;
 
   programs.fish.enable = true;
   # Install firefox.

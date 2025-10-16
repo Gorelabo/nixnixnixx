@@ -8,7 +8,8 @@
  
    home.username = "gorelab";
    home.homeDirectory = "/home/gorelab";
-
+   home.sessionPath  = [ "/home/gorelab/.cargo/bin" ];
+     
 #   home.shell = pkgs.fish;
 
    #Basic compatibility thing for home manager updates and such
