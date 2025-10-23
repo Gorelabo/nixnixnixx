@@ -96,7 +96,7 @@
     bc
     jq
     hwinfo
-    fcitx5
+#    fcitx5
     btrfs-assistant #not CLI, but important utility
     fzf
     p7zip
