@@ -139,6 +139,7 @@
 #    home-manager
 #    fish
      lact
+#     wineWow64Packages.unstableFull
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
