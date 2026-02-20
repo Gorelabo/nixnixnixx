@@ -101,6 +101,7 @@
 #    btrfs-assistant #not CLI, but important utility
     fzf
     p7zip
+    xev
   ];
 
   documentation.dev.enable = true;
