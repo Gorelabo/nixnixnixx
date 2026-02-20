@@ -71,6 +71,11 @@
     variant = "";
   };
 
+  environment.sessionVariables = {
+    WINE_BIN = "${pkgs.wineWowPackages.stableFull}/bin/wine64";
+    WINESERVER_BIN = "${pkgs.wineWowPackages.stableFull}/bin/wineserver";
+  };
+
   # Enable CUPS to print documents.
   services.printing.enable = true;
 

@@ -11,9 +11,5 @@
      protonup-ng
      protontricks
    ];
-
-   home.sessionVariables = {
-    WINE_BIN = "${pkgs.wineWow64Packages.unstableFull}/bin/wine64";
-    WINESERVER_BIN = "${pkgs.wineWow64Packages.unstableFull}/bin/wineserver";
-  };    
+    
 }
