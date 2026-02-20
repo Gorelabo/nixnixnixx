@@ -72,7 +72,7 @@
   };
 
   environment.sessionVariables = {
-    WINE_BIN = "${pkgs.wineWow64Packages.unstableFull}/bin/wine64";
+    WINE_BIN = "${pkgs.wineWow64Packages.unstableFull}/bin/wine";
     WINESERVER_BIN = "${pkgs.wineWow64Packages.unstableFull}/bin/wineserver";
   };
 
