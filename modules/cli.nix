@@ -20,6 +20,8 @@
     git
     cava
     dysk
+    crawl
+    crawlTiles
     cargo
     clang
     cava
