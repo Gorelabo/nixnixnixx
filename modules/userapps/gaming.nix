@@ -6,7 +6,7 @@
      lutris
      angband
      nethack
-     wineWowPackages.unstableFull
+     wineWow64Packages.unstableFull
      winetricks
      protonup-ng
      protontricks

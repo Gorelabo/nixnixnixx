@@ -6,7 +6,7 @@
   (import ./gaming.nix {inherit pkgs;})
   (import ./fish.nix {inherit config pkgs;})
   (import ./kitty.nix {inherit config pkgs;})
-  (import ./firefox.nix {inherit config pkgs;})
+#  (import ./firefox.nix {inherit config pkgs;})
   (import ./fastfetch.nix {inherit config pkgs;})
   (import ./nh.nix {inherit config pkgs;})
   (import ./hyprconf/hypridle.nix {inherit config pkgs;})
@@ -28,6 +28,7 @@
     vscode
     rust-analyzer
     nixd
+    firefox
   ];  
   
 }
