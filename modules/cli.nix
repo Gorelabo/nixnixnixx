@@ -43,6 +43,7 @@
     kdePackages.qt6ct
     kdePackages.qtwayland
     kdePackages.qtstyleplugin-kvantum
+    keyd
     lazydocker
     libappindicator
     libnotify
