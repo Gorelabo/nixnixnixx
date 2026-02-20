@@ -4,8 +4,8 @@
 
   programs.nh = {
     enable = true;
-    osFlake = "~/flake";
-    homeFlake = "~/flake";
+    osFlake = "/home/gorelab/flake";
+    homeFlake = "/home/gorelab/flake";
     clean = {
       enable = true;
       dates = "weekly";
