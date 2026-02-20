@@ -72,8 +72,8 @@
   };
 
   environment.sessionVariables = {
-    WINE_BIN = "${pkgs.wineWowPackages.stableFull}/bin/wine64";
-    WINESERVER_BIN = "${pkgs.wineWowPackages.stableFull}/bin/wineserver";
+    WINE_BIN = "${pkgs.wineWow64Packages.unstableFull}/bin/wine64";
+    WINESERVER_BIN = "${pkgs.wineWow64Packages.unstableFull}/bin/wineserver";
   };
 
   # Enable CUPS to print documents.
