@@ -20,13 +20,13 @@
     };
  
     thunar.enable = true;
-#    thunar.plugins = with pkgs.xfce; [
-#      exo
-#      mousepad
-#      thunar-archive-plugin
-#      thunar-volman
-#      tumbler
-#     ];
+    thunar.plugins = with pkgs.xfce; [
+      exo
+      mousepad
+      thunar-archive-plugin
+      thunar-volman
+      tumbler
+     ];
   };
 
   environment.systemPackages = with pkgs; [
@@ -41,11 +41,6 @@
     nwg-look
     waypaper
     hyprland-qt-support
-    exo
-    mousepad
-    thunar-archive-plugin
-    thunar-volman
-    tumbler
   ];
 }
     
