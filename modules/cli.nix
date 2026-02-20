@@ -59,6 +59,8 @@
     kdePackages.polkit-kde-agent-1
     unzip
     rofi
+    rbenv
+    ruby
     slurp
     swappy
     swaynotificationcenter
