@@ -10,6 +10,7 @@
      winetricks
      protonup-ng
      protontricks
+     basiliskii
    ];
     
 }
