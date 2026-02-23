@@ -14,4 +14,13 @@
       ];
     };
   };
+  
+  #Ensuring podman is enabled for  distrobox
+  virtualisation.podman = {
+    enable = true;
+  };
+ 
+ #Actually enabling distrobox
+ environment.systemPackages = [ pkgs.distrobox];
+
 }
