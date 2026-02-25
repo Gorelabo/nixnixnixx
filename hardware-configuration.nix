@@ -30,8 +30,8 @@
     };
 
   fileSystems."/mnt/ernalda" =
-    { device = "/dev/disk/by-uuid/fafc7a16-7224-4cdf-952b-41051404b783";
-      fsType = "btrfs";
+    { device = "/dev/disk/by-uuid/15acbfbe-9e46-4bc8-8316-974fa749148c";
+      fsType = "ext4";
     };
 
   swapDevices = [ ];
