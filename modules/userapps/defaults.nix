@@ -30,6 +30,7 @@
     rust-analyzer
     nixd
     firefox
+    gparted
   ];  
   
 }
