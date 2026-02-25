@@ -56,6 +56,7 @@
     openssl
     pciutils
     networkmanagerapplet
+    nix-tree
     pamixer
     pavucontrol
     playerctl
