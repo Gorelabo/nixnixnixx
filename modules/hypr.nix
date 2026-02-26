@@ -41,7 +41,7 @@
     nwg-look
     waypaper
     hyprland-qt-support
-    exo
+#    exo
     mousepad
     thunar-archive-plugin
     thunar-volman
