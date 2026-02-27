@@ -11,6 +11,7 @@
      protonup-ng
      protontricks
      basiliskii
+     gamemode
    ];
     
 }
