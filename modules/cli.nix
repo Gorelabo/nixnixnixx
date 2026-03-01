@@ -110,6 +110,7 @@
     xev
   ];
 
+  nixpkgs.overlays = [ (import ./userapps/lut.nix) ];
   documentation.dev.enable = true;
 }   
 

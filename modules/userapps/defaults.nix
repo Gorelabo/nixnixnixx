@@ -31,6 +31,7 @@
     nixd
     firefox
     gparted
-  ];  
+  ];
+  
   
 }
