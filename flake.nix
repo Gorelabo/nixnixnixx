@@ -1,6 +1,7 @@
 {
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    hyprland.url = "git+https://github.com/hyprwm/Hyprland?submodules=1";
     #home manager stuff
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -12,6 +13,7 @@
     #hostname
     nixosConfigurations =  {
       Sedenya = nixpkgs.lib.nixosSystem {
+      specialArgs = { inherit inputs; };
       #various configuration files, split up for this
       modules = [
         ./configuration.nix
