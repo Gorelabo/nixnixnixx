@@ -12,6 +12,7 @@
      protontricks
      basiliskii
      gamemode
+#     mudlet
    ];
     
 }
