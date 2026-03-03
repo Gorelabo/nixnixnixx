@@ -115,9 +115,6 @@
     (import ./userapps/lut.nix) 
   ]; 
 
-  overlays.default = final: prev: {
-    mudlet = prev.callPackage ./userapps/mudlet.nix; 
-  };
   documentation.dev.enable = true;
 }   
 

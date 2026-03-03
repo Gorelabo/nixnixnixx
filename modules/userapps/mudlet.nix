@@ -11,6 +11,7 @@
   hunspell,
   libGLU,
   qt6,
+  qt6Packages,
   libsecret,
   libzip,
   lua5_1,
@@ -18,6 +19,7 @@
   pugixml,
   discord-rpc,
   yajl,
+  assimp,
   withDiscordRpc ? false,
 }:
 
@@ -59,18 +61,12 @@ stdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "Mudlet";
     repo = "Mudlet";
-    rev = "Mudlet-${finalAttrs.version}";
+    rev = "Mudlet-4.20.1";
     fetchSubmodules = true;
     hash = "sha256-o3f2ChQ7COql+WEe2diATx7wIR0fOlxkXcGWlL1AYkE=";
   };
 
-  patches = [
-    (fetchpatch {
-      name = "cmake4-fix.patch";
-      url = "https://github.com/Mudlet/Mudlet/commit/933f2551fe3084f0fad6d8b971c6176fe154d8d7.patch?full_index=1";
-      hash = "sha256-MElSRhTaT1a5r/Pz3e7MTrzq0krjdspgW0woAB2C8jc=";
-    })
-  ];
+  patches = [];
 
   nativeBuildInputs = [
     cmake
@@ -84,10 +80,11 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   buildInputs = [
+    assimp
     boost
     hunspell
     libGLU
-    qt6.qtkeychain
+    qt6Packages.qtkeychain
     libsecret
     libzip
     luaEnv
@@ -112,8 +109,8 @@ stdenv.mkDerivation (finalAttrs: {
   installPhase = ''
     runHook preInstall
 
-    mkdir -pv $out/lib
-    cp 3rdparty/edbee-lib/edbee-lib/qslog/lib/libQsLog${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
+    #mkdir -pv $out/lib
+    #cp 3rdparty/edbee-lib/edbee-lib/qslog/lib/libQsLog${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
     mkdir -pv $out/share/mudlet
     cp -r ../src/mudlet-lua/lua $out/share/mudlet/
 
@@ -133,7 +130,7 @@ stdenv.mkDerivation (finalAttrs: {
       --prefix DYLD_LIBRARY_PATH : "${
         lib.makeLibraryPath (
           [
-            qt6.qtkeychain
+            qt6Packages.qtkeychain
           ]
           ++ lib.optional withDiscordRpc discord-rpc
         )
@@ -150,7 +147,7 @@ stdenv.mkDerivation (finalAttrs: {
       --prefix LD_LIBRARY_PATH : "${
         lib.makeLibraryPath (
           [
-            qt6.qtkeychain
+            qt6Packages.qtkeychain
           ]
           ++ lib.optional withDiscordRpc discord-rpc
         )

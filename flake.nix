@@ -23,6 +23,13 @@
         ./modules/amd.nix
         ./modules/fonts.nix
         ./modules/docker.nix
+        {
+          nixpkgs.overlays = [
+            (final: prev: {
+               mudlet = prev.callPackage ./modules/userapps/mudlet.nix { };
+            })
+          ];
+         }
         #Enabling home-manager and basic configuration
          home-manager.nixosModules.home-manager 
          {
