@@ -63,6 +63,7 @@
     kdePackages.polkit-kde-agent-1
     unzip
     rofi
+    proton-vpn-cli
     rbenv
     ruby
     slurp
