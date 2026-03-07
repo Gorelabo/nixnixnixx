@@ -120,6 +120,13 @@
   virtualisation.spiceUSBRedirection.enable = true;
 
   programs.fish.enable = true;
+
+  services.printing.enable = true;
+  services.avahi = {
+    enable = true;
+    nssmdns4 =  true;
+    openFirewall = true;
+  };
   # Install firefox.
   #programs.firefox.enable = true;
 

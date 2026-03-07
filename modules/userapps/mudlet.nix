@@ -18,6 +18,7 @@
   pcre,
   pugixml,
   discord-rpc,
+  autoPatchelfHook,
   yajl,
   assimp,
   withDiscordRpc ? false,
@@ -77,6 +78,7 @@ stdenv.mkDerivation (finalAttrs: {
     which
     qt6.wrapQtAppsHook
     qt6.qt5compat
+    autoPatchelfHook
   ];
 
   buildInputs = [
@@ -99,6 +101,8 @@ stdenv.mkDerivation (finalAttrs: {
   cmakeFlags = [
     # RPATH of binary /nix/store/.../bin/... contains a forbidden reference to /build/
     "-DCMAKE_SKIP_BUILD_RPATH=ON"
+    "-DCMAKE_INSTALL_RPATH=$out/lib"
+    "-DCMAKE_INSTALL_RPATH_USE_LINK_PATH=ON"
   ];
 
   env = {
@@ -106,11 +110,18 @@ stdenv.mkDerivation (finalAttrs: {
     WITH_UPDATER = "NO";
   };
 
+
+  postBuild = ''
+    addAutoPatchelfSearchPath 3rdparty/qt-tags-widget
+    addAutoPatchelfSearchPath 3rdparty/edbee-lib
+  '';
+
   installPhase = ''
     runHook preInstall
 
-#    mkdir -pv $out/lib
-#    cp /qslog/lib/libQsLog${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
+    mkdir -pv $out/lib
+    #cp /qslog/lib/libQsLog${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
+    cp /qt-tag-widget/QTagEdit${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
     mkdir -pv $out/share/mudlet
     cp -r ../src/mudlet-lua/lua $out/share/mudlet/
 
