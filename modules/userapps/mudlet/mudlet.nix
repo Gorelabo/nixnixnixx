@@ -1,4 +1,5 @@
 {
+  qt-tags-widget,
   lib,
   stdenv,
   fetchFromGitHub,
@@ -94,6 +95,7 @@ stdenv.mkDerivation (finalAttrs: {
     pugixml
     qt6.qtbase
     qt6.qtmultimedia
+    qt-tags-widget
     yajl
   ]
   ++ lib.optional withDiscordRpc discord-rpc;
