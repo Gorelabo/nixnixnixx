@@ -123,7 +123,7 @@ stdenv.mkDerivation (finalAttrs: {
 
     mkdir -pv $out/lib
     #cp /qslog/lib/libQsLog${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
-    cp /qt-tag-widget/QTagEdit${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
+#    cp /qt-tag-widget/QTagEdit${stdenv.hostPlatform.extensions.sharedLibrary} $out/lib
     mkdir -pv $out/share/mudlet
     cp -r ../src/mudlet-lua/lua $out/share/mudlet/
 

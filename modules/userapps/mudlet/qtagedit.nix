@@ -15,7 +15,7 @@ stdenv.mkDerivation (finalAttrs: {
     owner = "Mudlet";
     repo = "qt-tags-widget";
     rev = "aa9a487bfd78e0b061f6fb9d55377c664d16f378";
-    hash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+    hash = "sha256-eeGf/EAFtvHKgtvgkBEOFExW6hXXBhu2QLLa06Up2yw=";
   };
 
   nativeBuildInputs = [
@@ -26,5 +26,5 @@ stdenv.mkDerivation (finalAttrs: {
     
   cmakeFlags = [ "-DBUILD_SHARED_LIBS=ON" ];
 
-  dontWRAPQtApps = true;
-});
+  dontWrapQtApps = true;
+})
