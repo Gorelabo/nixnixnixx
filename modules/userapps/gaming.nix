@@ -1,8 +1,6 @@
 {pkgs, ... }:
-
-{
    
-   home.packages = with pkgs; [
+  home.packages = with pkgs; [
      lutris
      angband
      nethack
@@ -13,7 +11,8 @@
      basiliskii
      gamemode
      bottles
-#     mudlet
+#     awakened
+     mudlet
    ];
     
 }

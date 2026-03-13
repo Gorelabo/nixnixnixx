@@ -26,7 +26,12 @@
         {
           nixpkgs.overlays = [
             (final: prev: {
-               mudlet = prev.callPackage ./modules/userapps/mudlet.nix { };
+               qt-tags-widget = final.callPackage ./modules/userapps/mudlet/qttagedit.nix {
+                 inherit (final.qt6) qtbase;
+               };
+               mudlet = prev.callPackage ./modules/userapps/mudlet/mudlet.nix {
+                 inherit (final) qt-tags-widget;
+               };
             })
           ];
          }
