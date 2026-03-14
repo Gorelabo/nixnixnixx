@@ -91,7 +91,6 @@ stdenv.mkDerivation (finalAttrs: {
     libsecret
     libzip
     luaEnv
-    pcre
     pugixml
     qt6.qtbase
     qt6.qtmultimedia
