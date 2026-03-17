@@ -55,6 +55,16 @@
   # Enable the X11 windowing system.
 #  services.xserver.enable = true;
 
+#FS trim
+
+  services.fstrim.enable = true;
+
+#Performance mode for CPU
+  powerManagement.cpuFreqGovernor = "performance";
+
+#TMPFS
+  boot.tmp.useTmpfs = true;
+
   # Enable the GNOME Desktop Environment.
 #  services.displayManager.gdm.enable = true;
   services.desktopManager.gnome.enable = true;
