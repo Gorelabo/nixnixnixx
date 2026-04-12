@@ -25,6 +25,7 @@
     crawlTiles
     cargo
     clang
+    cowsay
     cava
     cargo
     cliphist
@@ -37,6 +38,7 @@
     fd
     feh
     file-roller
+    fortune
     glib
     gsettings-qt
     gnumake
