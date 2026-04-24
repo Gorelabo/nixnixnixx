@@ -69,7 +69,7 @@
   services.displayManager.gdm.enable = true;
 #  services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.gnome.enable = true;
-  services.desktopManager.cosmic.enable = false;
+  services.desktopManager.plasma6.enable = true;
 #trying Niri shortly
 #  programs.niri.enable = true;
 
@@ -160,6 +160,11 @@
      lact
 #     wineWow64Packages.unstableFull
   ];
+
+  #Electron environment variable
+  environment.sessionVariables = {
+    NIXOS_OZONE_WL = "1";
+  };
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
