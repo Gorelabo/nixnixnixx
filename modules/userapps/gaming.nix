@@ -13,7 +13,9 @@
      basiliskii
      gamemode
      bottles
-     libretro.swanstation
+     (retroarch.withCores ( cores: with cores; [
+        swanstation
+     ]))
 #     awakened
 #     mudlet
    ];
