@@ -13,6 +13,7 @@
      basiliskii
      gamemode
      bottles
+     libtero-swanstation
 #     awakened
 #     mudlet
    ];
