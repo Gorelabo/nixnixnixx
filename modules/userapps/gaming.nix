@@ -14,7 +14,7 @@
      gamemode
      bottles
 #     awakened
-     mudlet
+#     mudlet
    ];
     
 }

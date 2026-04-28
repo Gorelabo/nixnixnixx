@@ -11,7 +11,9 @@
     ];
     
   nix.settings = {
-  download-buffer-size = 524288000; # 500 MiB
+    download-buffer-size = 524288000; # 500 MiB
+    max-jobs = 4;
+    cores = 0;
   };
 
 

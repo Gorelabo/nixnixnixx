@@ -87,7 +87,6 @@
     caligula
     atop
     gdu
-    glances
     gping
     htop
     hyfetch
