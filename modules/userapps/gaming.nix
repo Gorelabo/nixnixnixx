@@ -15,6 +15,7 @@
      bottles
      (retroarch.withCores ( cores: with cores; [
         swanstation
+        genesis-plus-gx
      ]))
 #     awakened
 #     mudlet
