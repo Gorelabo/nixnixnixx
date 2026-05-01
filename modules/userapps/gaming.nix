@@ -16,6 +16,7 @@
      (retroarch.withCores ( cores: with cores; [
         swanstation
         genesis-plus-gx
+        mesen
      ]))
 #     awakened
 #     mudlet
