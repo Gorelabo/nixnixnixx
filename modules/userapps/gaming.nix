@@ -17,6 +17,7 @@
         swanstation
         genesis-plus-gx
         mesen
+        snes9x
      ]))
 #     awakened
 #     mudlet
