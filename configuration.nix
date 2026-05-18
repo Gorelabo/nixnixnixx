@@ -60,6 +60,8 @@
 #FS trim
 
   services.fstrim.enable = true;
+  
+  services.kdeconnect.enable = true;
 
 #Performance mode for CPU
   powerManagement.cpuFreqGovernor = "performance";
