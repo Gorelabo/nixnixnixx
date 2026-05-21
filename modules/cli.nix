@@ -4,6 +4,7 @@
 
 
   environment.systemPackages = with pkgs; [
+    kdePackages.kblocks
     ags
     grim
     ncdu
