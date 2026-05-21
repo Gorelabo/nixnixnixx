@@ -78,11 +78,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1778954430,
-        "narHash": "sha256-oaNyOr05lblaQdtbkbN1wO0b2KLIL2O1LkmwDgdQp4I=",
+        "lastModified": 1779213149,
+        "narHash": "sha256-Cf+p/T4Z3n9Sw0TiR3kQaIwQI+/hfvLJcoTzeq6yS3E=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "26aaab785b0bab4af60a2c42b22760fa906ef22a",
+        "rev": "bd868f769a69d3b6091a1da68a75cb83a181033c",
         "type": "github"
       },
       "original": {
@@ -166,11 +166,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1778954996,
-        "narHash": "sha256-TzIm5xGaSMEuE7hLGxQsLkwKGpN7TASYROitzxBoC7M=",
+        "lastModified": 1779307736,
+        "narHash": "sha256-3f4cLv5oNDlPyIvyEEgwnnosC2t9QKktRpe42EPHMYs=",
         "ref": "refs/heads/main",
-        "rev": "7d1e481bb8aaf0b56bd91eea24f2fd360eab1986",
-        "revCount": 7331,
+        "rev": "1c0a7d180d8465a185433d395c17f5b57fc75c6b",
+        "revCount": 7343,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/hyprwm/Hyprland"
