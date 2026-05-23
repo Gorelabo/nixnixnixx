@@ -14,6 +14,7 @@
      gamemode
      bottles
      heroic
+#     mudlet
      (retroarch.withCores ( cores: with cores; [
         swanstation
         genesis-plus-gx

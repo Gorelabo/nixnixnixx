@@ -70,10 +70,10 @@
   boot.tmp.useTmpfs = true;
 
   # Enable the GNOME Desktop Environment.
-#  services.displayManager.gdm.enable = true;
-#  services.displayManager.plasma-login-manager.enable = true;
+  services.displayManager.gdm.enable = true;
+  services.displayManager.plasma-login-manager.enable = true;
 #  services.desktopManager.gnome.enable = true;
-#  services.desktopManager.plasma6.enable = true;
+  services.desktopManager.plasma6.enable = true;
 #trying Niri shortly
 #  programs.niri.enable = true;
 
