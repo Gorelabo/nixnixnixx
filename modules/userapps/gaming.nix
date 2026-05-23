@@ -22,7 +22,7 @@
         snes9x
      ]))
 #     awakened
-#     mudlet
+     (pkgs.callPackage ./mudlet2.nix {})
    ];
-    
+
 }

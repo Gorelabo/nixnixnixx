@@ -13,7 +13,7 @@
   (import ./hyprconf/hyprlock.nix {inherit config pkgs;})
   (import ./neovim.nix { inherit config pkgs; })
   (import ./wine.nix { inherit config pkgs; })
-  (import ./mudlet2.nix { inherit pkgs; })
+#  (import ./mudlet2.nix { inherit pkgs; })
   ];
 
   #nixpkages.config.allowUnfree = true;
