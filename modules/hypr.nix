@@ -1,4 +1,4 @@
-{ pkgs, inputs, host, ... }:
+{ pkgs, inputs, host, lib, ... }:
 
 {
 
@@ -10,7 +10,8 @@
   programs = {
     hyprland = {
       enable = true;
-      package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
+     # package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
+      package = pkgs.hyprland;
       withUWSM = false;
       portalPackage = pkgs.xdg-desktop-portal-hyprland;
       xwayland.enable = true;
