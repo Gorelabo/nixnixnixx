@@ -68,14 +68,17 @@
 
 #TMPFS
   boot.tmp.useTmpfs = true;
+
+
 # Enable the GNOME Desktop Environment.
+#  services.displayManager.plasma-login-manager.enable = true;
   services.displayManager.sddm = {
     enable = true;
     wayland.enable = true;
   };
   services.desktopManager.plasma6.enable = true;
   services.desktopManager.gnome.enable = true;
-
+  programs.xwayland.enable = true;
 #trying Niri shortly
 #  programs.niri.enable = true;
 

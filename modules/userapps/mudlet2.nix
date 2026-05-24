@@ -17,4 +17,7 @@ in
     extraPkgs = pkgs: with pkgs; [
       lua5_1
     ];
+    extraBwrapArgs = [
+      "--cap-drop" "cap_sys_nice"
+    ];
 }

@@ -46,6 +46,7 @@
     grimblast
     inxi
     killall
+    kdePackages.qtbase
     kdePackages.qt6ct
     kdePackages.qtwayland
     kdePackages.qtstyleplugin-kvantum
