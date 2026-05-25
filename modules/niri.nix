@@ -1,4 +1,4 @@
-{ pkgs, ... }
+{ pkgs, ... }:
 
 {
 
@@ -11,7 +11,7 @@
     
     #optional packages
     enableSystemMonitoring = true;
-    enableDynamicThemeing = true;
+    enableDynamicTheming = true;
     enableAudioWavelength = true;
     enableClipboardPaste = true;
    
