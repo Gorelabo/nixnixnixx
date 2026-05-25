@@ -71,10 +71,14 @@
 
 
 # Enable the GNOME Desktop Environment.
-#  services.displayManager.plasma-login-manager.enable = true;
-  services.displayManager.sddm = {
+  services.greetd = {
     enable = true;
-    wayland.enable = true;
+    settings = {
+      default_session = {
+        command = "${pkgs.greetd.tuigreet}/bin/tuigreet --sessions /run/current-system/sw/share/wayland-sessions --remember";
+        user = "gorelab";
+      };
+    };
   };
 #  services.desktopManager.plasma6.enable = true;
   services.desktopManager.gnome.enable = true;
@@ -171,9 +175,9 @@
   ];
 
   #Electron environment variable
-  environment.sessionVariables = {
-    NIXOS_OZONE_WL = "1";
-  };
+#  environment.sessionVariables = {
+#    NIXOS_OZONE_WL = "1";
+#  };
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
