@@ -114,6 +114,7 @@
     fzf
     p7zip
     xev
+    xdotool
     xrandr
   ];
 
