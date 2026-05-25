@@ -18,7 +18,6 @@
     };
 
 
-    waybar.enable = true;
     hyprlock.enable = true;
     dconf.enable = true;
     seahorse.enable = true;
@@ -49,6 +48,7 @@
     mesa
     nwg-displays
     nwg-look
+    waybar
     waypaper
     hyprland-qt-support
 #    exo
