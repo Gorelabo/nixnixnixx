@@ -16,4 +16,8 @@
     enableClipboardPaste = true;
    
   };
+
+  enviroment.systemPackages = with pkgs; [
+    fuzzel
+  ];
 }

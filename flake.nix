@@ -23,7 +23,7 @@
         ./modules/amd.nix
         ./modules/fonts.nix
         ./modules/docker.nix
-#        ./modules/niri.nix
+        ./modules/niri.nix
         {
           nixpkgs.overlays = [
             (final: prev: {
