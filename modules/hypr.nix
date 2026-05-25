@@ -48,7 +48,7 @@
     mesa
     nwg-displays
     nwg-look
-    waybar
+ #   waybar
     waypaper
     hyprland-qt-support
 #    exo
