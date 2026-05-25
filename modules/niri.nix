@@ -17,7 +17,8 @@
    
   };
 
-  enviroment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
     fuzzel
+    xwayland-satellite
   ];
 }
