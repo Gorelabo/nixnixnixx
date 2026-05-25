@@ -76,9 +76,9 @@
     enable = true;
     wayland.enable = true;
   };
-  services.desktopManager.plasma6.enable = true;
+#  services.desktopManager.plasma6.enable = true;
   services.desktopManager.gnome.enable = true;
-  programs.xwayland.enable = true;
+#  programs.xwayland.enable = true;
 #trying Niri shortly
 #  programs.niri.enable = true;
 
