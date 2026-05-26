@@ -20,5 +20,19 @@
   environment.systemPackages = with pkgs; [
     fuzzel
     xwayland-satellite
+    polkit_gnome
   ];
+
+  systemd.user.services.polking-gnome-authentication-agent-1 = {
+    description = "polkit-gnome";
+    wantedBy = [ "graphical-session.target" ];
+    wants = [ "graphical-session.target" ];
+    after = [ "graphical-session.target" ];
+    serviceConfig = {
+      Type = "simple";
+      ExecStart = "${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1";
+      Restart = "on-failure";
+      TimeoutStopSec = 10;
+    };
+  }; 
 }
