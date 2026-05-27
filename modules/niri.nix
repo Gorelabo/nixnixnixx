@@ -4,6 +4,15 @@
 
   programs.niri.enable = true;
 
+  programs.uwsm = {
+    enable = true;
+    waylandCompositors.niri = {
+      prettyName = "niri";
+      comment = "Niri and UWSM";
+      binPath = "/run/current-system/sw/bin/niri";
+    };
+  };
+
   programs.dms-shell = {
     enable = true;
     systemd.enable = true;
