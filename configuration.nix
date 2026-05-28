@@ -64,6 +64,7 @@
   
   programs.kdeconnect.enable = true;
 
+  services.libinput.enable = true;
 #Performance mode for CPU
   powerManagement.cpuFreqGovernor = "performance";
 
