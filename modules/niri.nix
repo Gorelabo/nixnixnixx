@@ -2,9 +2,12 @@
 
 {
 
-  programs.niri.enable = true;
+  imports = [ inputs.niri.nixosModules.niri ];  
+  programs.niri = {
+    package = pkgs.niri-unstable;
+    enable = true;
+  };
  
-
   programs.dms-shell = {
     enable = true;
     systemd.enable = true;
