@@ -44,6 +44,7 @@
     gsettings-qt
     gnumake
     grimblast
+    hydra-check
     inxi
     killall
     kdePackages.qtbase
@@ -121,6 +122,7 @@
   nixpkgs.overlays = [ 
     (import ./userapps/lut.nix) 
   ]; 
+
 
   documentation.dev.enable = true;
 }   
