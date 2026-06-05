@@ -31,9 +31,6 @@
                qt-tags-widget = final.callPackage ./modules/userapps/mudlet/qtagedit.nix {
                  inherit (final.qt6) qtbase;
                };
-              # mudlet = prev.callPackage ./modules/userapps/mudlet/mudlet.nix {
-              #   inherit (final) qt-tags-widget;
-              # };
                openldap = prev.openldap.overrideAttrs {
                  doCheck = false;
                };

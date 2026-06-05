@@ -14,7 +14,7 @@
      gamemode
      bottles
      heroic
-#     mudlet
+     mudlet
      (retroarch.withCores ( cores: with cores; [
         swanstation
         genesis-plus-gx
@@ -22,7 +22,6 @@
         snes9x
      ]))
 #     awakened
-     (pkgs.callPackage ./mudlet2.nix {})
    ];
 
 }
