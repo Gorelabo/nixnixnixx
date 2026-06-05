@@ -63,6 +63,7 @@
     networkmanagerapplet
     nix-tree
     nix-prefetch
+    nix-update
     pamixer
     pavucontrol
     playerctl

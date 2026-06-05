@@ -28,14 +28,22 @@
         {
           nixpkgs.overlays = [
             (final: prev: {
-               qt-tags-widget = final.callPackage ./modules/userapps/mudlet/qtagedit.nix {
-                 inherit (final.qt6) qtbase;
+               mudlet = prev.mudlet.overrideAttrs (old: {
+               version = "unstable-2026-06-05";
+               src = final.fetchFromGitHub {
+                 owner = "Mudlet";
+                 repo = "Mudlet";
+                 rev = "31cb6263016bfb09885e7a8f5a6ba002c4fc36ba";
+                 fetchSubmodules = true;
+                 hash = "sha256-sze6J/LmyrLyZRYnPEgEArJosBVUAd1TwrRRpz+S/sE=";
                };
-               openldap = prev.openldap.overrideAttrs {
-                 doCheck = false;
-               };
+             });
+             openldap = prev.openldap.overrideAttrs {
+               doCheck = false;
+             };
             })
            inputs.niri.overlays.niri
+           
           ];
          }
         #Enabling home-manager and basic configuration
