@@ -78,7 +78,7 @@
     enable = true;
     settings = {
       default_session = {
-        command = "${pkgs.greetd.tuigreet}/bin/tuigreet --sessions /run/current-system/sw/share/wayland-sessions --remember";
+        command = "${pkgs.tuigreet}/bin/tuigreet --sessions /run/current-system/sw/share/wayland-sessions --remember";
         user = "gorelab";
       };
     };
