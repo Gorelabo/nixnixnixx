@@ -73,7 +73,7 @@
   boot.tmp.useTmpfs = true;
 
 
-# Enable the GNOME Desktop Environment.
+
   services.greetd = {
     enable = true;
     settings = {
@@ -84,7 +84,7 @@
     };
   };
 #  services.desktopManager.plasma6.enable = true;
-  services.desktopManager.gnome.enable = true;
+
 #  programs.xwayland.enable = true;
 #trying Niri shortly
 #  programs.niri.enable = true;
