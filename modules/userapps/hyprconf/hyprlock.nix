@@ -38,7 +38,7 @@
        {
          monitor = "";
          text = ''cmd[update:1000] echo "<span>$(date +$'%I:%M')</span>"'';
-         color = "rgba(205, 214, 224,, .75)";
+         color = "rgba(205, 214, 224, .75)";
          font_size = 40;
          font_family = "JetBrainsMono Nerd Font";
          position = "255, 240";
@@ -76,7 +76,7 @@
      #Ducks
      image = {
        monitor = "";
-       path = "~/.config/hypr/image.pnp";
+       path = "~/.config/hypr/image.png";
        border_size = 1;
        border_color = "rgba(137, 180, 250, .75)";
        size = 160;
@@ -115,7 +115,7 @@
        font_color = "rgb(205, 214, 214)";
        fade_on_empty = false;
        font_family = "JetBrainsMono Nerd Font";
-       paceholder_text = "<i><span foreground='##ffffff99'>🔒 Enter Password</span></i>";
+       placeholder_text = "<i><span foreground='##ffffff99'>🔒 Enter Password</span></i>";
        hide_input = false;
        position = "170, -220";
        halign = "left";

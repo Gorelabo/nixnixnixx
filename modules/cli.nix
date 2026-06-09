@@ -9,7 +9,6 @@
     grim
     ncdu
     curl
-    wget
     btrfs-progs
     btop
     cmatrix
@@ -27,10 +26,7 @@
     cargo
     clang
     cowsay
-    cava
-    cargo
     cliphist
-    dysk
     eog
     eza
     findutils
@@ -51,13 +47,12 @@
     kdePackages.qt6ct
     kdePackages.qtwayland
     kdePackages.qtstyleplugin-kvantum
- #   keyd
+    keyd
     lazydocker
     libappindicator
     libnotify
     #libsForQT5.qtstyleplugin-kvantum
     #libsForQT5.qt5ct
-    #nvtopPacakges.full
     openssl
     pciutils
     networkmanagerapplet
@@ -68,7 +63,6 @@
     pavucontrol
     playerctl
     kdePackages.polkit-kde-agent-1
-    unzip
     rofi
     proton-vpn-cli
     rbenv
@@ -111,8 +105,6 @@
     bc
     jq
     hwinfo
-#    fcitx5
-#    btrfs-assistant #not CLI, but important utility
     fzf
     p7zip
     xev
@@ -120,9 +112,6 @@
     xrandr
   ];
 
-  nixpkgs.overlays = [ 
-    (import ./userapps/lut.nix) 
-  ]; 
 
 
   documentation.dev.enable = true;

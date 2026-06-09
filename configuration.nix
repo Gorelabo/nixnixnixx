@@ -16,7 +16,10 @@
     cores = 0;
   };
 
-
+  hardware.graphics = {
+    enable = true;
+    enable32Bit = true;
+  };
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
@@ -72,7 +75,7 @@
 #TMPFS
   boot.tmp.useTmpfs = true;
 
-
+  drivers.amdgpu.enable = true;
 
   services.greetd = {
     enable = true;
