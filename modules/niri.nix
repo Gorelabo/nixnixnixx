@@ -26,16 +26,14 @@
     polkit_gnome
   ];
 
-  systemd.user.services.polkit-gnome-authentication-agent-1 = {
-    description = "polkit-gnome";
-    wantedBy = [ "graphical-session.target" ];
-    wants = [ "graphical-session.target" ];
-    after = [ "graphical-session.target" ];
+  systemd.user.services.xwayland-satellite = {
+    description = "Xwayland satellite";
+    after       = [ "niri.service" ];
+    wantedBy    = [ "niri.service" ];
     serviceConfig = {
-      Type = "simple";
-      ExecStart = "${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1";
-      Restart = "on-failure";
-      TimeoutStopSec = 10;
-    };
-  }; 
+     ExecStart    = "${pkgs.xwayland-satellite}/bin/xwayland-satellite";
+    Restart      = "on-failure";
+  };
+  environment.WAYLAND_DISPLAY = "wayland-1";
+}; 
 }

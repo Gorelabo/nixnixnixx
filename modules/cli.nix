@@ -6,6 +6,8 @@
   environment.systemPackages = with pkgs; [
     kdePackages.kblocks
     ags
+    adwaita-icon-theme
+    gnome-themes-extra
     grim
     ncdu
     curl

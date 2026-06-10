@@ -59,8 +59,6 @@
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];  
   nix.settings.trusted-users = [ "root" "gorelab" ];
-  # Enable the X11 windowing system.
-#  services.xserver.enable = true;
 
 #FS trim
 
@@ -86,11 +84,9 @@
       };
     };
   };
-#  services.desktopManager.plasma6.enable = true;
-
-#  programs.xwayland.enable = true;
 #trying Niri shortly
-#  programs.niri.enable = true;
+
+  services.desktopManager.gnome.enable = true;
 
   #Enable flatpak
   services.flatpak.enable = true;
@@ -122,7 +118,6 @@
   };
 
   # Enable touchpad support (enabled default in most desktopManager).
-  # services.xserver.libinput.enable = true;
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.gorelab = {
@@ -160,6 +155,7 @@
   # Install firefox.
   #programs.firefox.enable = true;
 
+  #Enablilng appimages
   programs.appimage = {
     enable = true;
     binfmt = true;
@@ -168,22 +164,8 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # List packages installed in system profile. To search, run:
-  # $ nix search wget
-  environment.systemPackages = with pkgs; [
-  #  vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
-  #  wget
-  #   discord
-#    home-manager
-#    fish
-     lact
-#     wineWow64Packages.unstableFull
-  ];
 
-  #Electron environment variable
-#  environment.sessionVariables = {
-#    NIXOS_OZONE_WL = "1";
-#  };
+
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
