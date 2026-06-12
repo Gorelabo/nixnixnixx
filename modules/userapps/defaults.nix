@@ -15,7 +15,6 @@
 
   ];
 
-  #nixpkages.config.allowUnfree = true;
    
 
    home.packages = with pkgs; [
@@ -25,8 +24,6 @@
     clippy
     rustc
     vscode
-    rust-analyzer
-    nixd
     firefox
     gparted
   ];

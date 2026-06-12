@@ -22,7 +22,7 @@
 
   environment.systemPackages = with pkgs; [
     fuzzel
-    xwayland-satellite
+    pkgs.xwayland-satellite-unstable
     polkit_gnome
   ];
 
@@ -31,9 +31,9 @@
     after       = [ "niri.service" ];
     wantedBy    = [ "niri.service" ];
     serviceConfig = {
-     ExecStart    = "${pkgs.xwayland-satellite}/bin/xwayland-satellite";
-    Restart      = "on-failure";
-  };
-  environment.WAYLAND_DISPLAY = "wayland-1";
-}; 
+      Type = "notify";
+      ExecStart    = "${pkgs.xwayland-satellite}/bin/xwayland-satellite";
+      Restart      = "on-failure";
+    };
+  }; 
 }
