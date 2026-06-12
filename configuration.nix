@@ -16,10 +16,6 @@
     cores = 0;
   };
 
-  hardware.graphics = {
-    enable = true;
-    enable32Bit = true;
-  };
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
