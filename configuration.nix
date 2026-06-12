@@ -24,6 +24,9 @@
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
   boot.kernelParams = [ "pci=noaer" ];
+  boot.kernel.sysctl = {
+    "kernel.split_lock_mitigate" = 0;
+  };
 
   networking.hostName = "Sedenya"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
