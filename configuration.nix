@@ -83,9 +83,8 @@
       };
     };
   };
-#trying Niri shortly
 
-  services.desktopManager.gnome.enable = true;
+  services.desktopManager.plasma6.enable = true;
 
   #Enable flatpak
   services.flatpak.enable = true;
