@@ -14,7 +14,7 @@
 #      package = pkgs.hyprland;
       withUWSM = false;
       portalPackage = pkgs.xdg-desktop-portal-hyprland;
-      xwayland.enable = true;
+      xwayland.enable = false;
     };
 
 
