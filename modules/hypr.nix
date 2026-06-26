@@ -18,7 +18,7 @@
     };
 
 
-    hyprlock.enable = true;
+    hyprlock.enable = false;
     dconf.enable = true;
     seahorse.enable = true;
     fuse.userAllowOther = true;
