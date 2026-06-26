@@ -9,7 +9,7 @@
 
   programs = {
     hyprland = {
-      enable = true;
+      enable = false;
       package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
 #      package = pkgs.hyprland;
       withUWSM = false;
