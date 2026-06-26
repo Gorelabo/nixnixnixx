@@ -10,7 +10,7 @@
   programs = {
     hyprland = {
       enable = false;
-      package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
+#      package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
 #      package = pkgs.hyprland;
       withUWSM = false;
       portalPackage = pkgs.xdg-desktop-portal-hyprland;
