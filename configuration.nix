@@ -75,7 +75,7 @@
   drivers.amdgpu.enable = true;
 
   services.greetd = {
-    enable = true;
+    enable = false;
     settings = {
       default_session = {
         command = "${pkgs.tuigreet}/bin/tuigreet --sessions /run/current-system/sw/share/wayland-sessions --remember --time";
@@ -83,7 +83,8 @@
       };
     };
   };
-
+  
+  services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.plasma6.enable = true;
 
   #Enable flatpak
