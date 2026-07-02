@@ -45,17 +45,6 @@
     hyprlang
     hyprshot
     hyprcursor
-    mesa
-    nwg-displays
-    nwg-look
-    waybar
-    waypaper
-    hyprland-qt-support
-#    exo
-    mousepad
-    thunar-archive-plugin
-    thunar-volman
-    tumbler
   ];
   
  

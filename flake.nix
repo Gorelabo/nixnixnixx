@@ -18,7 +18,7 @@
       #various configuration files, split up for this
       modules = [
         ./configuration.nix
-        ./modules/hypr.nix
+#        ./modules/hypr.nix
         ./modules/cli.nix #also some stuff for hypr to work, but undifferentatied in source dotfile, so fuck it  
         ./modules/portals.nix
         ./modules/amd.nix

@@ -2,6 +2,8 @@
 
 {
 
+  
+  programs.thunar.enable = true;
 
   environment.systemPackages = with pkgs; [
     kdePackages.kblocks
@@ -69,6 +71,7 @@
     proton-vpn-cli
     rbenv
     ruby
+    sbctl
     slurp
     swappy
     swaynotificationcenter
@@ -112,6 +115,17 @@
     xev
     xdotool
     xrandr
+    mesa
+    nwg-displays
+    nwg-look
+    waybar
+    waypaper
+    hyprland-qt-support
+#    exo
+    mousepad
+    thunar-archive-plugin
+    thunar-volman
+    tumbler
   ];
 
 

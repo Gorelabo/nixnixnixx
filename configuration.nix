@@ -18,7 +18,8 @@
 
 
   # Bootloader.
-  boot.loader.systemd-boot.enable = true;
+ # boot.loader.systemd-boot.enable = true;
+  boot.loader.limine.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
   # Use latest kernel.
@@ -143,7 +144,16 @@
   
   virtualisation.spiceUSBRedirection.enable = true;
 
-  programs.fish.enable = true;
+  programs = {
+    fish.enable = true;
+    dconf.enable = true;
+    seahorse.enable = true;
+    fuse.userAllowOther = true;
+    gnupg.agent = {
+      enable = true;
+      enableSSHSupport = true;
+    };
+  };
 
   
   services.avahi = {
