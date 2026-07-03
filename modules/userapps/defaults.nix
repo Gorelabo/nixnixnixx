@@ -26,6 +26,7 @@
     vscode
     firefox
     gparted
+    gimp
   ];
   
  
