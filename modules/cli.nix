@@ -69,6 +69,7 @@
     kdePackages.polkit-kde-agent-1
     rofi
     proton-vpn-cli
+    ranger
     rbenv
     ruby
     sbctl
