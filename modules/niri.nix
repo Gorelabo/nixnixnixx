@@ -12,6 +12,8 @@
     enable = true;
     systemd.enable = true;
     systemd.restartIfChanged = true;
+
+    enableCalendarEvents = false;
     
     #optional packages
     enableSystemMonitoring = true;
