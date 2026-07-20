@@ -12,7 +12,7 @@
      protontricks
      basiliskii
      gamemode
-     bottles
+#     bottles
      heroic
      mudlet
      (retroarch.withCores ( cores: with cores; [
