@@ -38,9 +38,6 @@
                  hash = "sha256-sze6J/LmyrLyZRYnPEgEArJosBVUAd1TwrRRpz+S/sE=";
                };
              });
-             openldap = prev.openldap.overrideAttrs {
-               doCheck = false;
-             };
              lutris-unwrapped = prev.lutris-unwrapped.overrideAttrs (old: rec {
                version = "0.5.22";
                src = prev.fetchFromGitHub {
