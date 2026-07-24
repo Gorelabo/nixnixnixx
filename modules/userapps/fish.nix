@@ -19,10 +19,10 @@
       }
     ]; 
     shellAliases = { 
-      ls = "eza -al --color=always --group-directories-first --icons";
-      la = "eza -a --color=always --group-directories-first --icons";
-      ll = "eza -l --color=always --group-directories-first --icons";
-      lt = "eza -aT --color=always --group-directories-first --icons";
+      ls = "eza -al --color=always --group-directories-first --icons=auto";
+      la = "eza -a --color=always --group-directories-first --icons=auto";
+      ll = "eza -l --color=always --group-directories-first --icons=auto";
+      lt = "eza -aT --color=always --group-directories-first --icons=auto";
       "l." = "eza -a | grep -e '^\.'";
       tarnow = "tar -acf";
       untar = "tar -txvf";
