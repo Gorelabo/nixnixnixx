@@ -76,15 +76,15 @@
 
   drivers.amdgpu.enable = true;
 
-  services.greetd = {
-    enable = false;
-    settings = {
-      default_session = {
-        command = "${pkgs.tuigreet}/bin/tuigreet --sessions /run/current-system/sw/share/wayland-sessions --remember --time";
-        user = "greeter";
-      };
-    };
-  };
+#  services.greetd = {
+#    enable = false;
+#    settings = {
+#      default_session = {
+#        command = "${pkgs.tuigreet}/bin/tuigreet --sessions /run/current-system/sw/share/wayland-sessions --remember --time";
+#        user = "greeter";
+#      };
+#    };
+#  };
   
   services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.plasma6.enable = true;
