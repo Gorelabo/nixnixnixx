@@ -145,6 +145,8 @@
   
   virtualisation.spiceUSBRedirection.enable = true;
 
+
+
   programs = {
     fish.enable = true;
     dconf.enable = true;
@@ -154,6 +156,7 @@
       enable = true;
       enableSSHSupport = true;
     };
+    nix-ld.enable = true;
   };
 
   

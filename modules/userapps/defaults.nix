@@ -26,7 +26,6 @@
     rust-analyzer
     rustfmt
     rustc
-    vscode
     firefox
     gparted
     gimp
