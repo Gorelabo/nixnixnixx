@@ -22,6 +22,8 @@
     spotify
     starship
     clippy
+    jetbrains.rust-rover
+    rust-analyzer
     rustfmt
     rustc
     vscode
