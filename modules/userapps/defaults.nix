@@ -22,6 +22,7 @@
     spotify
     starship
     clippy
+    rustfmt
     rustc
     vscode
     firefox
