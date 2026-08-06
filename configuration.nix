@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 
-{ config, pkgs, ... }:
+{ config, pkgs, lib, ... }:
 
 {
   imports =
@@ -88,7 +88,7 @@
   
   services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.plasma6.enable = true;
-
+  services.displayManager.defaultSession = lib.mkForce "niri";
   #Enable flatpak
   services.flatpak.enable = true;
 

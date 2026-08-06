@@ -40,8 +40,8 @@
 
     
     font = {
-      name = "FantasqueSansM Nerd Font Mono Bold";
-      size = 14;
+      name = "nerd-fonts.jetbrains-mono";
+      size = 12;
     };
   };
 }
