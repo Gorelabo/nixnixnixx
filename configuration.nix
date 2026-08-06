@@ -146,14 +146,20 @@
   virtualisation.spiceUSBRedirection.enable = true;
 
 
-
- 
-
-  
-  services.avahi = {
-    enable = true;
-    nssmdns4 =  true;
-    openFirewall = true;
+  programs = {
+    fish.enable = true;
+    dconf.enable = true;
+    seahorse.enable = true;
+    fuse.userAllowOther = true;
+    gnupg.agent = {
+      enable = true;
+      enableSSHSupport = true;
+    };
+    services.avahi = {
+      enable = true;
+      nssmdns4 =  true;
+      openFirewall = true;
+    };
   };
   # Install firefox.
   #programs.firefox.enable = true;
