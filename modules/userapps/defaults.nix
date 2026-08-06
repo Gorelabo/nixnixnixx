@@ -10,7 +10,6 @@
   (import ./nh.nix {inherit config pkgs;})
   (import ./hyprconf/hypridle.nix {inherit config pkgs;})
   (import ./hyprconf/hyprlock.nix {inherit config pkgs;})
-  (import ./neovim.nix { inherit config pkgs; })
   (import ./wine.nix { inherit config pkgs; })
 
   ];
