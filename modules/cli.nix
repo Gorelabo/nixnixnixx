@@ -43,7 +43,7 @@
     glib
     gsettings-qt
     gnumake
-    grimblast
+    #grimblast
     hydra-check
     inxi
     killall

@@ -8,29 +8,24 @@
     [ (modulesPath + "/installer/scan/not-detected.nix")
     ];
 
-  boot.initrd.availableKernelModules = [ "xhci_pci" "ahci" "nvme" "usbhid" "usb_storage" "sd_mod" ];
+  boot.initrd.availableKernelModules = [ "xhci_pci" "ahci" "nvme" "usb_storage" "usbhid" "sd_mod" ];
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-intel" ];
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/5cb89458-138c-4713-b08b-f8a50e9723bf";
+    { device = "/dev/disk/by-uuid/63133a29-9889-409d-b1a7-2156fec8bed1";
       fsType = "ext4";
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/BD4D-9ECD";
+    { device = "/dev/disk/by-uuid/2352-B7B9";
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };
 
   fileSystems."/home" =
     { device = "/dev/disk/by-uuid/5f4d1366-75e2-46ee-8ce7-29e9ad104c97";
-      fsType = "ext4";
-    };
-
-  fileSystems."/mnt/ernalda" =
-    { device = "/dev/disk/by-uuid/15acbfbe-9e46-4bc8-8316-974fa749148c";
       fsType = "ext4";
     };
 

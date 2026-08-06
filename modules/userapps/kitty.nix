@@ -6,22 +6,38 @@
     enable = true;
     themeFile = "atelier-sulphurpool-dark";
     settings = {
-      dynamic_background_opacity = true;
-      enable_audio_bell = false;
-      confirm_os_window_close = 0;
-      #background_opacity = "0.9";
-      #dynamic_background_opacity = "1";
-      scrollback_lines = 2000;
+      #Window Configuration
+ window_padding_width = 12;
+      background_opacity =  1.0;
+      baground_blur = 32;
+      hide_window_decorations = true;
+      #Cursor Configuration
+      cursor_shape = "block";
+      cursor_blink_interval = 1;
+      scrollback_lines = 3000;
+      #Terminal Features
+      copy_on_select = false;
+      strip_trailing_spaces = "smart";
       linux_display_server = "auto";
-       wheel_scroll_min_lines = "1";
-      window_padding_width = "4";
-      cursor_trail = "1";
-      selection_foreground = "none";
-      selection_background = "none";
-      foreground = "#dddddd";
-      background = "#000000";
-      cursor = "#dddddd";
+      wheel_scroll_min_lines = "1";
+      tab_bar_edge = "top";
+      tab_bar_style =  "powerline";
+      tab_powerline_style = "slanted";
+      tab_bar_align = "left";
+      tab_bar_min_tabs = 2;
+      tab_activity_symbol = " ● ";
+      background = "#222436";
     };
+
+
+    keybindings  = {
+      "ctrl+shift+n" = "new_window";
+      "ctrl+t" = "new_tab";
+      "ctrl+plus" = "change_font_size all +1.0";
+      "ctrl+minus" = "change_font_size all -1.0";
+      "ctrl+0" = "change_font_size all 0";
+     };
+
     
     font = {
       name = "FantasqueSansM Nerd Font Mono Bold";
