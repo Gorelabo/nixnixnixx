@@ -22,13 +22,13 @@
     spotify
     starship
     clippy
-    jetbrains.rust-rover
     rust-analyzer
     rustfmt
     rustc
     firefox
     gparted
     gimp
+    neovim
   ];
   
  
