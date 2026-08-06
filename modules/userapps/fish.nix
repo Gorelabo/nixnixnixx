@@ -7,8 +7,7 @@
         set -U __done_min_cmd_duration 30000
       '';
       interactiveShellInit = 
-        builtins.readFile ../../extras/done.fish
-        + ''
+      ''
         starship init fish | source
           function fish_greeting
             fastfetch
