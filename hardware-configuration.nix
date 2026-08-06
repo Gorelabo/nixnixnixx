@@ -29,6 +29,12 @@
       fsType = "ext4";
     };
 
+    fileSystems."/mnt/ernalda" = {
+      device = "dev/disk/by-uuid/15acbfbe-9e46-4bc8-8316-974fa749148c";
+      fsType = "ext4";
+    };
+      
+
   swapDevices = [ ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";

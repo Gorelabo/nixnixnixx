@@ -147,37 +147,7 @@
 
 
 
-  programs = {
-    fish.enable = true;
-    dconf.enable = true;
-    seahorse.enable = true;
-    fuse.userAllowOther = true;
-    gnupg.agent = {
-      enable = true;
-      enableSSHSupport = true;
-    };
-    nix-ld.enable = true;
-    nix-ld.libraries = with pkgs; [
-      xorg.libX11
-      xorg.libXext
-      xorg.libXrender
-      xorg.libXtst
-      xorg.libXi
-      xorg.libXrandr
-      xorg.libXcomposite
-      xorg.libXcursor
-      xorg.libXdamage
-      xorg.libXfixes
-      xorg.libxcb
-      xorg.libSM
-      xorg.libICE
-      stdenv.cc.cc.lib
-      zlib
-      glib
-      fontconfig
-      freetype
-    ];
-  };
+ 
 
   
   services.avahi = {
