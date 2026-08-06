@@ -40,7 +40,7 @@
 
     
     font = {
-      name = "nerd-fonts.jetbrains-mono";
+      name = "JetBrainsMono Nerd Font";
       size = 12;
     };
   };
