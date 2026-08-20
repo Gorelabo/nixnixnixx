@@ -1,6 +1,14 @@
 { pkgs, config, ... }:
 
 {
+
+
+  programs.direnv = {
+    enable = true;
+    nix-direnv.enable = true;
+    enableFishIntegration = true;
+  };
+
   programs.fish = {
     enable = true;
       shellInit = ''
