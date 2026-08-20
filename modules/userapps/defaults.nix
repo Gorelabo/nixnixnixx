@@ -32,7 +32,8 @@
     cmake
     libtool
     libvterm
-    emacs
     mu
-  ];
+    emacs
+    emacsPackages.mu4e
+   ];
 }
