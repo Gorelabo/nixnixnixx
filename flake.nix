@@ -48,7 +48,7 @@
                 };
               });
             })
-#             inputs.niri.overlays.niri
+            inputs.niri.overlays.niri
           ];
          }
         #Enabling home-manager and basic configuration
