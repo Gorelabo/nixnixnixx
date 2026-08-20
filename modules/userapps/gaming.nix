@@ -8,7 +8,7 @@
      sil
      #wineWow64Packages.unstableFull
      winetricks
-     protonup-ng
+     protonup-qt
      protontricks
      basiliskii
      gamemode
