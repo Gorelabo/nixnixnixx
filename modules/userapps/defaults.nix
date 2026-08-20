@@ -28,6 +28,8 @@
     nil
     gopls
     rust-analyzer
+    magit
+    dired
     mu
     isync
     msmtp
