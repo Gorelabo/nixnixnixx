@@ -20,13 +20,14 @@
     discord
     spotify
     starship
-    clippy
-    rustfmt
-    rustc
     firefox
     gparted
     gimp
     neovim
+    emacs
+    nil
+    gopls
+    rust-analyzer
   ];
   
  
