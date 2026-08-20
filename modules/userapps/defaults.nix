@@ -24,18 +24,15 @@
     gparted
     gimp
     neovim
-    emacs
     nil
     gopls
     rust-analyzer
-    mu
     isync
     msmtp
     cmake
     libtool
     libvterm
+    emacs
+    mu
   ];
-  
- 
-  
 }
