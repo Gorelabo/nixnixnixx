@@ -44,7 +44,8 @@
       grep = "grep --color=auto";
       fgrep = "fgrep --color=auto";
       egrep = "egrep --color=auto";
-      hw = "hwinfo --short";  
+      hw = "hwinfo --short";
+      emacs = "emacs -nw";
      };  
    };
 }
