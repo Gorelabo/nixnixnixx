@@ -14,26 +14,30 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/63133a29-9889-409d-b1a7-2156fec8bed1";
+    { device = "/dev/disk/by-uuid/3f45dba5-ac16-4208-8c97-59e0b8edb0e7";
       fsType = "ext4";
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/2352-B7B9";
+    { device = "/dev/disk/by-uuid/CFA9-459F";
       fsType = "vfat";
-      options = [ "fmask=0077" "dmask=0077" ];
+      options = [ "fmask=0022" "dmask=0022" ];
+    };
+
+  fileSystems."/mnt/issaries" =
+    { device = "/dev/disk/by-uuid/1a29c3f1-6f27-4329-b2d4-f94104e8f593";
+      fsType = "ext4";
+    };
+
+  fileSystems."/mnt/ernalda" =
+    { device = "/dev/disk/by-uuid/15acbfbe-9e46-4bc8-8316-974fa749148c";
+      fsType = "ext4";
     };
 
   fileSystems."/home" =
     { device = "/dev/disk/by-uuid/5f4d1366-75e2-46ee-8ce7-29e9ad104c97";
       fsType = "ext4";
     };
-
-    fileSystems."/mnt/ernalda" = {
-      device = "dev/disk/by-uuid/15acbfbe-9e46-4bc8-8316-974fa749148c";
-      fsType = "ext4";
-    };
-      
 
   swapDevices = [ ];
 

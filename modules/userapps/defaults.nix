@@ -21,7 +21,6 @@
     spotify
     starship
     clippy
-    rust-analyzer
     rustfmt
     rustc
     firefox
