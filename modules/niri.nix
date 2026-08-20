@@ -2,9 +2,7 @@
 
 {
 
- # imports = [ inputs.niri.nixosModules.niri ];
   programs.niri = {
-#    package = pkgs.niri-unstable;
     enable = true;
   };
  
@@ -24,7 +22,6 @@
 
   environment.systemPackages = with pkgs; [
     fuzzel
- #   pkgs.xwayland-satellite-unstable
     xwayland-satellite
     polkit_gnome
   ];

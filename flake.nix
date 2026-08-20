@@ -1,8 +1,6 @@
 {
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-#    hyprland.url = "git+https://github.com/hyprwm/Hyprland?submodules=1";
-#    niri.url = "github:sodiboo/niri-flake";
     #home manager stuff
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -18,7 +16,6 @@
       #various configuration files, split up for this
       modules = [
         ./configuration.nix
-#        ./modules/hypr.nix
         ./modules/cli.nix #also some stuff for hypr to work, but undifferentatied in source dotfile, so fuck it  
         ./modules/portals.nix
         ./modules/amd.nix
@@ -48,7 +45,6 @@
                 };
               });
             })
-#            inputs.niri.overlays.niri
           ];
          }
         #Enabling home-manager and basic configuration
