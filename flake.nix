@@ -2,7 +2,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 #    hyprland.url = "git+https://github.com/hyprwm/Hyprland?submodules=1";
-#    niri.url = "github:sodiboo/niri-flake";
+    niri.url = "github:sodiboo/niri-flake";
     #home manager stuff
     home-manager = {
       url = "github:nix-community/home-manager";
