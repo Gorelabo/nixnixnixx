@@ -30,9 +30,9 @@
                src = final.fetchFromGitHub {
                  owner = "Mudlet";
                  repo = "Mudlet";
-                 rev = "31cb6263016bfb09885e7a8f5a6ba002c4fc36ba";
+                 rev = "12f5d8101545d765d905aa0cce3fe87551dbcf50";
                  fetchSubmodules = true;
-                 hash = "sha256-sze6J/LmyrLyZRYnPEgEArJosBVUAd1TwrRRpz+S/sE=";
+                 hash = "sha256-5QtgnIdFRF9oKvfkbnsAW4LsuFnEOcMbFZwwL8vIE+o";
                };
              });
              lutris-unwrapped = prev.lutris-unwrapped.overrideAttrs (old: rec {
