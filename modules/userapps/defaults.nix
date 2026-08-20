@@ -28,6 +28,14 @@
     nil
     gopls
     rust-analyzer
+    magit
+    dired
+    mu
+    isync
+    msmtp
+    cmake
+    libtool
+    libvterm
   ];
   
  
