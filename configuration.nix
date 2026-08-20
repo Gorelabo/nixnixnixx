@@ -137,7 +137,7 @@
      ];
    };
 
- # services.lact.enable = true;
+  services.lact.enable = true;
 
   programs.virt-manager.enable = true;
 
