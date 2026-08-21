@@ -5,7 +5,8 @@
      lutris
      angband
      nethack
-     sil
+     sil-q
+     brogue-ce
      #wineWow64Packages.unstableFull
      winetricks
      protonup-qt
