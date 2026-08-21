@@ -22,6 +22,7 @@
         ./modules/fonts.nix
         ./modules/docker.nix
         ./modules/niri.nix
+        ./modules/adguard.nix
         {
           nixpkgs.overlays = [
             (final: prev: {
