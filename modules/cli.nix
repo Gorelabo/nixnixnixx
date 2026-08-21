@@ -44,6 +44,7 @@
     gsettings-qt
     gnumake
     #grimblast
+    macchina
     hydra-check
     inxi
     killall
