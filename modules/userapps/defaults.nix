@@ -8,8 +8,6 @@
   (import ./kitty.nix {inherit config pkgs;})
   (import ./fastfetch.nix {inherit config pkgs;})
   (import ./nh.nix {inherit config pkgs;})
-  (import ./hyprconf/hypridle.nix {inherit config pkgs;})
-  (import ./hyprconf/hyprlock.nix {inherit config pkgs;})
   (import ./wine.nix { inherit config pkgs; })
 
   ];
