@@ -135,7 +135,17 @@
      extraCompatPackages = with pkgs; [
        proton-ge-bin
      ];
-   };
+  };
+
+  programs.gamescope = {
+    enable = true;
+    capSysNice = false;
+    args = [
+      "-W" "1920"
+      "-H" "1080"
+      "-r" "75"
+    ];
+  };
 
   services.lact.enable = true;
 
