@@ -31,6 +31,8 @@
       kochi-substitute
       source-code-pro
       ttf_bitstream_vera
+      font-misc-misc
+      font-cursor-misc
     ];
   };
 
