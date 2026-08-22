@@ -22,6 +22,7 @@
     gimp
     neovim
     nil
+    nixfmt
     gopls
     rust-analyzer
     isync
