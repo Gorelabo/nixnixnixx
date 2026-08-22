@@ -23,6 +23,7 @@
         ./modules/docker.nix
         ./modules/niri.nix
         ./modules/adguard.nix
+        ./modules/sunshine.nix
         {
           nixpkgs.overlays = [
             (final: prev: {
