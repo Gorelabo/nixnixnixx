@@ -36,7 +36,7 @@
         };
        #reddit
         "jid1-xUfzOsOFlzSOXg@jetpack" = {
-          install_url = "https://addons.mozilla.org/firefox/downloads/file/4424459/reddit_enhancement_suite-5.24.8.xpi";
+          install_url = "https://addons.mozilla.org/firefox/downloads/file/4424459/reddit_enhancement_suite-5.24.10.xpi";
           installation_mode = "force_installed";
         };
       };
