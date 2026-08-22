@@ -17,7 +17,7 @@
     
     policies = {
       DisableTelemetry = true;
-      DisableFireFoxStudies = true;
+      DisableFirefoxStudies = true;
       EnableTrackingProtection = {
         Value = true;
         Cryptomining = true;
