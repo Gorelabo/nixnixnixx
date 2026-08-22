@@ -33,5 +33,6 @@
     mu
     emacs
     emacsPackages.mu4e
+    vlc
    ];
 }
