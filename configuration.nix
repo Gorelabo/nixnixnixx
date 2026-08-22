@@ -183,6 +183,7 @@
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
+  home-manager.backupFileExtension = "hm-backup";
 
 
 

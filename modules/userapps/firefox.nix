@@ -8,6 +8,7 @@
       "gorelab" = {
         id = 0;
         isDefault = true;
+        path = "gorelab-old-profile-20260208_113355-backup";
         settings = {
           "browser.startup.homepage" = "about:blank";
          };
@@ -16,14 +17,13 @@
     
     policies = {
       DisableTelemetry = true;
-      DisableFireFoxxStuudies = true;
+      DisableFireFoxStudies = true;
       EnableTrackingProtection = {
         Value = true;
         Cryptomining = true;
         Fingerprinting = true;
       };
       DisableFirefoxAccounts = false;
-      DisplayBookmarksTool = "newtab";
       DisplayMenuBar = "default-off";
       SearchBar = "unified";
     

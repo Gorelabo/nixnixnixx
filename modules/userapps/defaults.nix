@@ -9,7 +9,7 @@
   (import ./fastfetch.nix {inherit config pkgs;})
   (import ./nh.nix {inherit config pkgs;})
   (import ./wine.nix { inherit config pkgs; })
-
+  (import ./firefox.nix { inherit config pkgs; })
   ];
 
    
@@ -18,7 +18,6 @@
     discord
     spotify
     starship
-    firefox
     gparted
     gimp
     neovim
