@@ -24,8 +24,6 @@
     nil
     nixfmt
     gopls
-    rust-analyzer
-    clippy
     isync
     msmtp
     cmake
