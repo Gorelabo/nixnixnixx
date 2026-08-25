@@ -22,10 +22,6 @@
         end
       '';
     plugins = [
-      {
-        name = "done";
-        src = pkgs.fishPlugins.done.src;
-      }  
       {	
 	name = "pure";
         src = pkgs.fishPlugins.pure.src;
