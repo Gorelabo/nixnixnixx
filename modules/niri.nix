@@ -5,9 +5,14 @@
   programs.niri = {
     enable = true;
   };
- 
-  programs.dms-shell = {
+
+  programs.noctalia = {
     enable = true;
+    recommendedServices.enable = true;
+  };
+
+  programs.dms-shell = {
+    enable = false;
     systemd.enable = true;
     systemd.restartIfChanged = true;
 
