@@ -31,6 +31,8 @@
     polkit_gnome
   ];
 
+  services.gnome.gnome-keyring.enable = true;
+
   systemd.user.services.xwayland-satellite = {
     description = "Xwayland satellite";
     after       = [ "niri.service" ];
