@@ -14,19 +14,44 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/3f45dba5-ac16-4208-8c97-59e0b8edb0e7";
-      fsType = "ext4";
+    { device = "/dev/disk/by-uuid/67fe7024-1e95-4610-9ce9-7b9ff17503be";
+      fsType = "btrfs";
+      options = [ "subvol=@" "compress=zstd" "noatime" "ssd" ];
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/CFA9-459F";
+    { device = "/dev/disk/by-uuid/8B49-E2E8";
       fsType = "vfat";
       options = [ "fmask=0022" "dmask=0022" ];
     };
 
-  fileSystems."/mnt/issaries" =
-    { device = "/dev/disk/by-uuid/1a29c3f1-6f27-4329-b2d4-f94104e8f593";
+  fileSystems."/home" =
+    { device = "/dev/disk/by-uuid/5f4d1366-75e2-46ee-8ce7-29e9ad104c97";
       fsType = "ext4";
+    };
+
+  fileSystems."/root" =
+    { device = "/dev/disk/by-uuid/67fe7024-1e95-4610-9ce9-7b9ff17503be";
+      fsType = "btrfs";
+      options = [ "subvol=@root" "compress=zstd" "noatime" "ssd" ];
+    };
+
+  fileSystems."/nix" =
+    { device = "/dev/disk/by-uuid/67fe7024-1e95-4610-9ce9-7b9ff17503be";
+      fsType = "btrfs";
+      options = [ "subvol=@nix" "compress=zstd" "noatime" "ssd" ];
+    };
+
+  fileSystems."/var" =
+    { device = "/dev/disk/by-uuid/67fe7024-1e95-4610-9ce9-7b9ff17503be";
+      fsType = "btrfs";
+      options = [ "subvol=@var" "compress=zstd" "noatime" "ssd" ];
+    };
+
+  fileSystems."/tmp" =
+    { device = "/dev/disk/by-uuid/67fe7024-1e95-4610-9ce9-7b9ff17503be";
+      fsType = "btrfs";
+      options = [ "subvol=@tmp" "compress=zstd" "noatime" "ssd" ];
     };
 
   fileSystems."/mnt/ernalda" =
@@ -34,9 +59,10 @@
       fsType = "ext4";
     };
 
-  fileSystems."/home" =
-    { device = "/dev/disk/by-uuid/5f4d1366-75e2-46ee-8ce7-29e9ad104c97";
-      fsType = "ext4";
+  fileSystems."/mnt/issaries" =
+    { device = "/dev/disk/by-uuid/67fe7024-1e95-4610-9ce9-7b9ff17503be";
+      fsType = "btrfs";
+      options = [ "subvol=@issaries" "compress=zstd" "noatime" "ssd" ];
     };
 
   swapDevices = [ ];

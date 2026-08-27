@@ -33,6 +33,5 @@
     emacs
     emacsPackages.mu4e
     vlc
-    element-desktop
    ];
 }
