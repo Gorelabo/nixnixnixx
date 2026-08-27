@@ -20,6 +20,13 @@
           function fish_greeting
             fastfetch
         end
+        if [ "$fish_key_bindings" = fish_vi_keybindings ]
+          bind -Minsert ! __history_previous_comand
+          bind -Minsert '$' __history_previous_command_arguments
+        else
+          bind ! __history_previous_command
+          bind '$' __history_previous_command_arguments
+        end
       '';
     plugins = [
       {
