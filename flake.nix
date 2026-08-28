@@ -28,13 +28,13 @@
           nixpkgs.overlays = [
             (final: prev: {
                mudlet = prev.mudlet.overrideAttrs (old: {
-               version = "unstable-2026-06-05";
+               version = "unstable-2026-08-28";
                src = final.fetchFromGitHub {
                  owner = "Mudlet";
                  repo = "Mudlet";
-                 rev = "12f5d8101545d765d905aa0cce3fe87551dbcf50";
+                 rev = "577f4188a9b85588668407f0f5953c3684746dbe";
                  fetchSubmodules = true;
-                 hash = "sha256-5QtgnIdFRF9oKvfkbnsAW4LsuFnEOcMbFZwwL8vIE+o";
+                 hash = "sha256-YppUEKSzPsaCnnhFri3+Af0D+5pouT3YDaeh/0le+7Q=";
                };
              });
             })
